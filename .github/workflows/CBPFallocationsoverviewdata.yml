@@ -3,7 +3,7 @@ name: CBPF Allocations Overview Static Data Update
 on:
     workflow_dispatch:
     schedule:
-        - cron: "0 */6 * * *"
+        - cron: "27 */4 * * *"
 
 concurrency:
     group: data-repo-push

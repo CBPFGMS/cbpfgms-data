@@ -3,7 +3,7 @@ name: Attributions Static Data Update
 on:
     workflow_dispatch:
     schedule:
-        - cron: "0 */6 * * *"
+        - cron: "37 */4 * * *"
 
 concurrency:
     group: data-repo-push
