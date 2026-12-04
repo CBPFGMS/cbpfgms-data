@@ -49,19 +49,6 @@ export const apiFiles: ApiFile[] = [
 		type: "complete",
 		extension: "json",
 	},
-	//
-	{
-		url: "https://cbpfapib.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=GLB_INDIC_MST&GlobalIndicatorType=&$format=csv",
-		name: "MstGlobalIndicators",
-		type: "complete",
-		extension: "csv",
-	},
-	{
-		url: "https://cbpfgms.github.io/pfbi-data/mst/MstCountry.json",
-		name: "MstRegions",
-		type: "complete",
-		extension: "json",
-	},
 	{
 		url: `${bdtApiBaseUrl}bdt2/api/public/v1/beneficiary/?group_name=US_Tranche_2026&$format=csv`,
 		name: "TotalBeneficiaries",
