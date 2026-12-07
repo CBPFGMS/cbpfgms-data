@@ -144,7 +144,7 @@ export const apiFiles: ApiFile[] = [
 	{
 		url: "https://cbpfapi.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=PROJECT_EMERGENCY_OneGMS&PoolfundCodeAbbrv=&AllocationYear=&FundTypeId=1&$format=csv",
 		name: "EmergenciesData",
-		type: "range",
+		type: "complete",
 		extension: "csv",
 	},
 	{
