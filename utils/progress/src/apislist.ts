@@ -43,7 +43,6 @@ export const apiFiles: ApiFile[] = [
 		type: "complete",
 		extension: "csv",
 	},
-	//
 	{
 		url: "https://cbpfapi.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=GLB_INDIC_MST&GlobalIndicatorType=&$format=csv",
 		name: "MstGlobalIndicators",
@@ -55,6 +54,12 @@ export const apiFiles: ApiFile[] = [
 		name: "MstEmergencies",
 		type: "complete",
 		extension: "csv",
+	},
+	{
+		url: "https://cbpfapi.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=MstCVAType",
+		name: "MstCVA",
+		type: "complete",
+		extension: "json",
 	},
 	{
 		url: `${bdtApiBaseUrl}bdt2/api/public/v1/beneficiary/?$format=csv`,
