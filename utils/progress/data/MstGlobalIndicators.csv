@@ -1,0 +1,823 @@
+Id,Name,HasM,HasW,HasB,HasG,UnitNm,UnitAb,CommClstrId,Active,Code,TypeId,ProjectTypeId,GlobalStandardActivityId,IsCore,ReportingMethodId
+1,(Global) Ag.4 - Number of animals distributed,0,0,0,0,Animals,Animals,9,1,Ag.4,1,,,0,
+2,"(Global) Ag.2 - Number of animals vaccinated, dewormed and/or treated",0,0,0,0,Animals,Animals,9,1,Ag.2,1,,,0,
+3,(Global) PM.2 - Number of areas/items cleared of explosive hazards  ,0,0,0,0,Areas,Areas,21,1,PM.2,1,,,0,
+4,(Global) CP.5 - Number of child-friendly spaces established and/or rehabilitated,0,0,0,0,Locations,Locations,17,1,CP.5,1,,,0,
+5,(Global) Ed.1 - Number of children accessing formal or non-formal education,0,0,1,1,Children,Children,8,1,Ed.1,1,,,0,
+6,"(Global) CP.3 - Number of children receiving protection support (e.g. family tracing, reunification, reintegration, case management services, etc)\",0,0,1,1,Children,Children,17,1,CP.3,1,,,0,
+7,(Global) WS.13 - Number of communal sanitation facilities (e.g. latrines) and/or communal bathing facilities constructed or rehabilitated,0,0,0,0,Facilities,Facilities,23,1,WS.13,1,,,0,
+8,"(Global) WS.15 - Number of communal water points (e.g. wells, boreholes, water taps stands, systems) constructed and/or rehabilitated",0,0,0,0,Facilities,Facilities,23,1,WS.15,1,,,0,
+9,(Global) CM.1 - Number of displacement sites supported with appropriate site management services,0,0,0,0,Sites,Sites,1,1,CM.1,1,,,0,
+10,(Global) CM.1 - Number of displacement sites supported with appropriate site management services,0,0,0,0,Sites,Sites,22,1,CM.1,1,,,0,
+11,(Global) CM.2 - Number of displacement sites with inclusive and representative (incl. gender-responsive) governance structures,0,0,0,0,Sites,Sites,1,1,CM.2,1,,,0,
+12,(Global) CM.2 - Number of displacement sites with inclusive and representative (incl. gender-responsive) governance structures,0,0,0,0,Sites,Sites,22,1,CM.2,1,,,0,
+13,(Global) CM.3 - Number of displacement sites with physical site improvements,0,0,0,0,Sites,Sites,1,1,CM.3,1,,,0,
+14,(Global) CM.3 - Number of displacement sites with physical site improvements,0,0,0,0,Sites,Sites,22,1,CM.3,1,,,0,
+15,"(Global) PM.3 - Number of explosive ordnance survivors receiving legal, health, rehabilitation and psychosocial care, and/or economic support",1,1,1,1,People,People,21,1,PM.3,1,,,0,
+16,(Global) H.7 - Number of functional health facilities supported,0,0,0,0,Facilities,Facilities,11,1,H.7,1,,,0,
+17,(Global) H.7 - Number of functional health facilities supported,0,0,0,0,Facilities,Facilities,12,1,H.7,1,,,0,
+18,(Global) SP.3 - Number of health care providers receiving training on the minimum emergency response package for sexual  and reproductive health,1,1,0,0,Staff,Staff,11,1,SP.3,1,,,0,
+19,(Global) SP.3 - Number of health care providers receiving training on the minimum emergency response package for sexual  and reproductive health,1,1,0,0,Staff,Staff,12,1,SP.3,1,,,0,
+20,(Global) SP.3 - Number of health care providers receiving training on the minimum emergency response package for sexual  and reproductive health,1,1,0,0,Staff,Staff,18,1,SP.3,1,,,0,
+21,(Global) WS.14 - Number of household sanitation facilities (e.g. latrines) and/or household bathing facilities constructed or rehabilitated,0,0,0,0,Facilities,Facilities,23,1,WS.14,1,,,0,
+22,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,1,1,CC.3,1,,,0,
+23,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,2,1,CC.3,1,,,0,
+24,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,8,1,CC.3,1,,,0,
+25,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,9,1,CC.3,1,,,0,
+26,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,10,1,CC.3,1,,,0,
+27,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,11,1,CC.3,1,,,0,
+28,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,12,1,CC.3,1,,,0,
+29,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,15,1,CC.3,1,,,0,
+30,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,16,1,CC.3,1,,,0,
+31,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,17,1,CC.3,1,,,0,
+32,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,18,1,CC.3,1,,,0,
+33,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,19,1,CC.3,1,,,0,
+34,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,21,1,CC.3,1,,,0,
+35,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,22,1,CC.3,1,,,0,
+36,"(Global) CC.3 - TCB - Number of humanitarian workers (UN staff, implementing partner staff, etc) receiving training on prevention  of sexual exploitation and abuse",1,1,0,0,Staff,Staff,23,1,CC.3,1,,,0,
+37,(Global) CC.1 - TCB - Number of implementing partner staff receiving training to support programme implementation,1,1,0,0,Staff,Staff,10,1,CC.1,1,,,0,
+38,(Global) CC.1 - TCB - Number of implementing partner staff receiving training to support programme implementation,1,1,0,0,Staff,Staff,11,1,CC.1,1,,,0,
+39,(Global) CC.1 - TCB - Number of implementing partner staff receiving training to support programme implementation,1,1,0,0,Staff,Staff,12,1,CC.1,1,,,0,
+40,(Global) CC.1 - TCB - Number of implementing partner staff receiving training to support programme implementation,1,1,0,0,Staff,Staff,15,1,CC.1,1,,,0,
+41,(Global) CC.1 - TCB - Number of implementing partner staff receiving training to support programme implementation,1,1,0,0,Staff,Staff,16,1,CC.1,1,,,0,
+42,(Global) CC.1 - TCB - Number of implementing partner staff receiving training to support programme implementation,1,1,0,0,Staff,Staff,17,1,CC.1,1,,,0,
+43,(Global) CC.1 - TCB - Number of implementing partner staff receiving training to support programme implementation,1,1,0,0,Staff,Staff,18,1,CC.1,1,,,0,
+44,(Global) CC.1 - TCB - Number of implementing partner staff receiving training to support programme implementation,1,1,0,0,Staff,Staff,19,1,CC.1,1,,,0,
+45,(Global) CC.1 - TCB - Number of implementing partner staff receiving training to support programme implementation,1,1,0,0,Staff,Staff,21,1,CC.1,1,,,0,
+46,(Global) CC.1 - TCB - Number of implementing partner staff receiving training to support programme implementation,1,1,0,0,Staff,Staff,22,1,CC.1,1,,,0,
+47,(Global) CC.1 - TCB - Number of implementing partner staff receiving training to support programme implementation,1,1,0,0,Staff,Staff,23,1,CC.1,1,,,0,
+48,(Global) CM.4 - Number of people (humanitarian staff and/or camp authorities) receiving training on CCCM,1,1,1,1,People,People,1,1,CM.4,1,,,0,
+49,(Global) CM.4 - Number of people (humanitarian staff and/or camp authorities) receiving training on CCCM,1,1,1,1,People,People,22,1,CM.4,1,,,0,
+50,(Global) CM.5 - Number of people (target populations) receiving training on CCCM,1,1,1,1,People,People,1,1,CM.5,1,,,0,
+51,(Global) CM.5 - Number of people (target populations) receiving training on CCCM,1,1,1,1,People,People,22,1,CM.5,1,,,0,
+52,"(Global) Ed.3 - Number of people (teachers and/or children) accessing teaching, learning and/or recreational materials",1,1,1,1,People,People,8,1,Ed.3,1,,,0,
+53,(Global) CP.4 - Number of people accessing protection activities and/or services through child-friendly spaces,1,1,1,1,People,People,17,1,CP.4,1,,,0,
+54,(Global) PP.1b - Number of people accessing protection referral mechanisms and/or pathways,1,1,1,1,People,People,16,1,PP.1b,1,,,0,
+55,(Global) PP.1b - Number of people accessing protection referral mechanisms and/or pathways,1,1,1,1,People,People,18,1,PP.1b,1,,,0,
+56,(Global) SP.2b - Number of people accessing services enabled by inter-agency emergency reproductive health kits,1,1,1,1,People,People,12,1,SP.2b,1,,,0,
+57,(Global) SP.2b - Number of people accessing services enabled by inter-agency emergency reproductive health kits,1,1,1,1,People,People,18,1,SP.2b,1,,,0,
+58,(Global) SN.6 - Number of people accessing shelter services,1,1,1,1,People,People,22,1,SN.6,1,,,0,
+59,"(Global) WS.6 - Number of people accessing sufficient and safe water for drinking, cooking and/or personal hygiene use as  per agreed sector standard",1,1,1,1,People,People,23,1,WS.6,1,,,0,
+60,(Global) PS.1a - Number of people accessing women- and girl-friendly safe spaces and/or centres,1,1,1,1,People,People,12,1,PS.1a,1,,,0,
+61,(Global) PS.1a - Number of people accessing women- and girl-friendly safe spaces and/or centres,1,1,1,1,People,People,18,1,PS.1a,1,,,0,
+62,(Global) N.2a - Number of people admitted in MAM treatment programme,1,1,1,1,People,People,15,1,N.2a,1,,,0,
+63,(Global) N.3a - Number of people admitted to SAM treatment programme (therapeutic feeding),1,1,1,1,People,People,15,1,N.3a,1,,,0,
+64,(Global) H.9 - Number of people provided with mental health and/or psycho-social support services,1,1,1,1,People,People,11,1,H.9,1,,,0,
+65,(Global) H.9 - Number of people provided with mental health and/or psycho-social support services,1,1,1,1,People,People,16,1,H.9,1,,,0,
+66,(Global) Ag.1 - Number of people receiving agricultural inputs (items/packages/kits),1,1,1,1,People,People,9,1,Ag.1,1,,,0,
+67,(Global) N.1 - Number of people receiving blanket supplementary feeding (MAM prevention),1,1,1,1,People,People,15,1,N.1,1,,,0,
+68,(Global) SP.4 - Number of people receiving clinical management of rape services,1,1,1,1,People,People,12,1,SP.4,1,,,0,
+69,(Global) SP.4 - Number of people receiving clinical management of rape services,1,1,1,1,People,People,18,1,SP.4,1,,,0,
+70,(Global) WS.16a - Number of people receiving critical WASH supplies (e.g. WASH/hygiene kits),1,1,1,1,People,People,23,1,WS.16a,1,,,0,
+71,(Global) SP.5 - Number of people receiving GBV and/or SRH medical assistance,1,1,1,1,People,People,12,1,SP.5,1,,,0,
+72,(Global) SP.5 - Number of people receiving GBV and/or SRH medical assistance,1,1,1,1,People,People,18,1,SP.5,1,,,0,
+73,(Global) PS.2 - Number of people receiving GBV psycho-social support and/or GBV case management,1,1,1,1,People,People,12,1,PS.2,1,,,0,
+74,(Global) PS.2 - Number of people receiving GBV psycho-social support and/or GBV case management,1,1,1,1,People,People,18,1,PS.2,1,,,0,
+75,(Global) FN.1a - Number of people receiving in-kind food assistance,1,1,1,1,People,People,10,1,FN.1a,1,,,0,
+76,(Global) FN.1a - Number of people receiving in-kind food assistance,1,1,1,1,People,People,15,1,FN.1a,1,,,0,
+77,(Global) SN.2a - Number of people receiving in-kind NFI assistance,1,1,1,1,People,People,22,1,SN.2a,1,,,0,
+78,(Global) SN.1a - Number of people receiving in-kind shelter assistance,1,1,1,1,People,People,22,1,SN.1a,1,,,0,
+79,(Global) Ag.3 - Number of people receiving livestock inputs (animal feed/live animals/kits/packages),1,1,1,1,People,People,9,1,Ag.3,1,,,0,
+80,(Global) SP.1b - Number of people receiving menstrual hygiene management kits and/or dignity kits,1,1,1,1,People,People,12,1,SP.1b,1,,,0,
+81,(Global) SP.1b - Number of people receiving menstrual hygiene management kits and/or dignity kits,1,1,1,1,People,People,18,1,SP.1b,1,,,0,
+82,(Global) H.2 - Number of people receiving surgical procedures for trauma,1,1,1,1,People,People,11,1,H.2,1,,,0,
+83,"(Global) N.6 - Number of people receiving training and/or community awareness sessions on maternal, infant and young child feeding in emergencies",1,1,1,1,People,People,15,1,N.6,1,,,0,
+84,"(Global) N.6 - Number of people receiving training and/or community awareness sessions on maternal, infant and young  child feeding in emergencies",1,1,1,1,People,People,15,1,N.6,1,,,0,
+85,"(Global) Ag.6 - Number of people receiving training on agricultural skills, practices and/or technologies",1,1,1,1,People,People,9,1,Ag.6,1,,,0,
+86,"(Global) Ag.6 - Number of people receiving training on agricultural skills, practices and/or technologies  ",1,1,1,1,People,People,9,1,Ag.6,1,,,0,
+87,(Global) PM.4 - Number of people receiving training to deliver explosive ordnance risk education,1,1,1,1,People,People,21,1,PM.4,1,,,0,
+88,(Global) H.11 - Number of people receiving treatment for acute watery diarrhea (incl. cholera),1,1,1,1,People,People,11,1,H.11,1,,,0,
+89,(Global) N.5 - Number of people receiving vitamins and/or micronutrient supplements,1,1,1,1,People,People,15,1,N.5,1,,,0,
+90,(Global) WS.17 - Number of people receiving WASH/hygiene messaging,1,1,1,1,People,People,23,1,WS.17,1,,,0,
+91,(Global) H.10 - Number of people referred to higher level and/or specialized health services,1,1,1,1,People,People,11,1,H.10,1,,,0,
+92,(Global) H.10 - Number of people referred to higher level and/or specialized health services,1,1,1,1,People,People,12,1,H.10,1,,,0,
+93,(Global) N.4 - Number of people screened for acute malnutrition,1,1,1,1,People,People,15,1,N.4,1,,,0,
+94,(Global) H.4 - Number of people vaccinated,1,1,1,1,People,People,11,1,H.4,1,,,0,
+95,(Global) H.8 - Number of primary healthcare consultations provided,0,0,0,0,Consultations,Consultations,11,1,H.8,1,,,0,
+96,(Global) PP.1a - Number of protection referral mechanisms and/or pathways established and regularly updated,0,0,0,0,Number,number,16,1,PP.1a,1,,,0,
+97,(Global) PP.1a - Number of protection referral mechanisms and/or pathways established and regularly updated,0,0,0,0,Number,number,18,1,PP.1a,1,,,0,
+98,(Global) CS.6 - Number of Security Risk Assessments conducted,0,0,0,0,Assessments,Assessments,2,1,CS.6,1,,,0,
+99,(Global) CS.6 - Number of Security Risk Assessments conducted,0,0,0,0,Assessments,Assessments,3,1,CS.6,1,,,0,
+100,(Global) CS.6 - Number of Security Risk Assessments conducted,0,0,0,0,Assessments,Assessments,4,1,CS.6,1,,,0,
+101,(Global) CS.6 - Number of Security Risk Assessments conducted,0,0,0,0,Assessments,Assessments,5,1,CS.6,1,,,0,
+102,(Global) CS.6 - Number of Security Risk Assessments conducted,0,0,0,0,Assessments,Assessments,6,1,CS.6,1,,,0,
+103,(Global) CS.7 - Number of security updates and/or reports shared with HCT,0,0,0,0,Reports,Reports,2,1,CS.7,1,,,0,
+104,(Global) CS.7 - Number of security updates and/or reports shared with HCT,0,0,0,0,Reports,Reports,3,1,CS.7,1,,,0,
+105,(Global) CS.7 - Number of security updates and/or reports shared with HCT,0,0,0,0,Reports,Reports,4,1,CS.7,1,,,0,
+106,(Global) CS.7 - Number of security updates and/or reports shared with HCT,0,0,0,0,Reports,Reports,5,1,CS.7,1,,,0,
+107,(Global) CS.7 - Number of security updates and/or reports shared with HCT,0,0,0,0,Reports,Reports,6,1,CS.7,1,,,0,
+108,(Global) SN.3 - Number of shelters and common shelter structures constructed or rehabilitated,0,0,0,0,Locations,Locations,22,1,SN.3,1,,,0,
+109,"(Global) Ed.4 - Number of teachers receiving training on basic pedagogical skills, psycho-social skills and/or life-saving skills",1,1,0,0,Teachers,Teachers,8,1,Ed.4,1,,,0,
+110,(Global) Ed.2 - Number of temporary learning spaces and/or centres established and/or rehabilitated,0,0,0,0,Learning Spaces,Learning Spaces,8,1,Ed.2,1,,,0,
+111,"(Global) PS.1b - Number of women- and girl-friendly safe spaces and/or centres constructed, rehabilitated and/or supported",0,0,0,0,Locations,Locations,12,1,PS.1b,1,,,0,
+112,"(Global) PS.1b - Number of women- and girl-friendly safe spaces and/or centres constructed, rehabilitated and/or supported",0,0,0,0,Locations,Locations,18,1,PS.1b,1,,,0,
+113,(Global) Ag.7 - Percentage change in crop yields,0,0,0,0,Percentage,%,9,1,Ag.7,2,,,0,
+114,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,1,0,AP.4b,1,,,0,
+115,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,8,0,AP.4b,1,,,0,
+116,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,9,0,AP.4b,1,,,0,
+117,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,10,0,AP.4b,1,,,0,
+118,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,11,0,AP.4b,1,,,0,
+119,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,12,0,AP.4b,1,,,0,
+120,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,13,0,AP.4b,1,,,0,
+121,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,15,0,AP.4b,1,,,0,
+122,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,16,0,AP.4b,1,,,0,
+123,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,17,0,AP.4b,1,,,0,
+124,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,18,0,AP.4b,1,,,0,
+125,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,19,0,AP.4b,1,,,0,
+126,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,21,0,AP.4b,1,,,0,
+127,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,22,0,AP.4b,1,,,0,
+128,"(Global) AP.4b - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,23,0,AP.4b,1,,,0,
+129,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,1,1,AP.2b,1,,,0,
+130,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,8,1,AP.2b,1,,,0,
+131,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,9,1,AP.2b,1,,,0,
+132,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,10,1,AP.2b,1,,,0,
+133,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,11,1,AP.2b,1,,,0,
+134,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,12,1,AP.2b,1,,,0,
+135,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,13,1,AP.2b,1,,,0,
+136,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,15,1,AP.2b,1,,,0,
+137,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,16,1,AP.2b,1,,,0,
+138,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,17,1,AP.2b,1,,,0,
+139,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,18,1,AP.2b,1,,,0,
+140,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,19,1,AP.2b,1,,,0,
+141,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,21,1,AP.2b,1,,,0,
+142,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,22,1,AP.2b,1,,,0,
+143,(Global) AP.2b - AAP - Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,23,1,AP.2b,1,,,0,
+144,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,1,1,AP.1b,1,,,0,
+145,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,8,1,AP.1b,1,,,0,
+146,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,9,1,AP.1b,1,,,0,
+147,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,10,1,AP.1b,1,,,0,
+148,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,11,1,AP.1b,1,,,0,
+149,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,12,1,AP.1b,1,,,0,
+150,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,13,1,AP.1b,1,,,0,
+151,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,15,1,AP.1b,1,,,0,
+152,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,16,1,AP.1b,1,,,0,
+153,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,17,1,AP.1b,1,,,0,
+154,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,18,1,AP.1b,1,,,0,
+155,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,19,1,AP.1b,1,,,0,
+156,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,21,1,AP.1b,1,,,0,
+157,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,22,1,AP.1b,1,,,0,
+158,(Global) AP.1b - AAP - Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,23,1,AP.1b,1,,,0,
+159,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,1,1,AP.5b,1,,,0,
+160,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,8,1,AP.5b,1,,,0,
+161,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,9,1,AP.5b,1,,,0,
+162,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,10,1,AP.5b,1,,,0,
+163,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,11,1,AP.5b,1,,,0,
+164,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,12,1,AP.5b,1,,,0,
+165,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,13,1,AP.5b,1,,,0,
+166,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,15,1,AP.5b,1,,,0,
+167,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,16,1,AP.5b,1,,,0,
+168,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,17,1,AP.5b,1,,,0,
+169,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,18,1,AP.5b,1,,,0,
+170,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,19,1,AP.5b,1,,,0,
+171,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,21,1,AP.5b,1,,,0,
+172,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,22,1,AP.5b,1,,,0,
+173,"(Global) AP.5b - AAP - Percentage of affected people who state that they were able to access humanitarian assistance and  services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,23,1,AP.5b,1,,,0,
+174,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,1,1,AP.3b,1,,,0,
+175,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,8,1,AP.3b,1,,,0,
+176,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,9,1,AP.3b,1,,,0,
+177,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,10,1,AP.3b,1,,,0,
+178,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,11,1,AP.3b,1,,,0,
+179,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,12,1,AP.3b,1,,,0,
+180,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,13,1,AP.3b,1,,,0,
+181,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,15,1,AP.3b,1,,,0,
+182,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,16,1,AP.3b,1,,,0,
+183,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,17,1,AP.3b,1,,,0,
+184,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,18,1,AP.3b,1,,,0,
+185,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,19,1,AP.3b,1,,,0,
+186,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,21,1,AP.3b,1,,,0,
+187,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,22,1,AP.3b,1,,,0,
+188,(Global) AP.3b - AAP - Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,23,1,AP.3b,1,,,0,
+189,(Global) FS.1c - Percentage of households relying on crisis livelihoods coping strategies,0,0,0,0,Percentage,%,9,1,FS.1c,2,,,0,
+190,(Global) FS.1c - Percentage of households relying on crisis livelihoods coping strategies,0,0,0,0,Percentage,%,10,1,FS.1c,2,,,0,
+191,(Global) FS.1c - Percentage of households relying on crisis livelihoods coping strategies,0,0,0,0,Percentage,%,13,1,FS.1c,2,,,0,
+192,(Global) FS.1d - Percentage of households relying on emergency livelihoods coping strategies,0,0,0,0,Percentage,%,9,1,FS.1d,2,,,0,
+193,(Global) FS.1d - Percentage of households relying on emergency livelihoods coping strategies,0,0,0,0,Percentage,%,10,1,FS.1d,2,,,0,
+194,(Global) FS.1d - Percentage of households relying on emergency livelihoods coping strategies,0,0,0,0,Percentage,%,13,1,FS.1d,2,,,0,
+195,(Global) FS.1a - Percentage of households relying on neutral livelihoods coping strategies,0,0,0,0,Percentage,%,9,1,FS.1a,2,,,0,
+196,(Global) FS.1a - Percentage of households relying on neutral livelihoods coping strategies,0,0,0,0,Percentage,%,10,1,FS.1a,2,,,0,
+197,(Global) FS.1a - Percentage of households relying on neutral livelihoods coping strategies,0,0,0,0,Percentage,%,13,1,FS.1a,2,,,0,
+198,(Global) FS.1b - Percentage of households relying on stress livelihoods coping strategies,0,0,0,0,Percentage,%,9,1,FS.1b,2,,,0,
+199,(Global) FS.1b - Percentage of households relying on stress livelihoods coping strategies,0,0,0,0,Percentage,%,10,1,FS.1b,2,,,0,
+200,(Global) FS.1b - Percentage of households relying on stress livelihoods coping strategies,0,0,0,0,Percentage,%,13,1,FS.1b,2,,,0,
+201,(Global) SN.7 - Percentage of households reporting adequate access to household non-food items,0,0,0,0,Percentage,%,22,1,SN.7,2,,,0,
+202,(Global) WS.19 - Percentage of households that can demonstrate effective treatment of their water to meet the recognized standards for water quality,0,0,0,0,Percentage,%,23,1,WS.19,2,,,0,
+203,(Global) FS.2 - Percentage of households who report being able to meet the basic needs of their households according to  their priorities,0,0,0,0,Percentage,%,9,1,FS.2,2,,,0,
+204,(Global) FS.2 - Percentage of households who report being able to meet the basic needs of their households according to  their priorities,0,0,0,0,Percentage,%,10,1,FS.2,2,,,0,
+205,(Global) FS.2 - Percentage of households who report being able to meet the basic needs of their households according to  their priorities,0,0,0,0,Percentage,%,13,1,FS.2,2,,,0,
+206,(Global) FS.2 - Percentage of households who report being able to meet the basic needs of their households according to  their priorities,0,0,0,0,Percentage,%,22,1,FS.2,2,,,0,
+207,(Global) FS.2 - Percentage of households who report being able to meet the basic needs of their households according to  their priorities,0,0,0,0,Percentage,%,23,1,FS.2,2,,,0,
+208,(Global) SN.8 - Percentage of households whose shelter solutions meet agreed technical and performance standards,0,0,0,0,Percentage,%,22,0,SN.8,2,,,0,
+209,(Global) FS.5b - Percentage of households with a borderline food consumption score,0,0,0,0,Percentage,%,9,1,FS.5b,2,,,0,
+210,(Global) FS.5b - Percentage of households with a borderline food consumption score,0,0,0,0,Percentage,%,10,1,FS.5b,2,,,0,
+211,(Global) FS.5b - Percentage of households with a borderline food consumption score,0,0,0,0,Percentage,%,13,1,FS.5b,2,,,0,
+212,(Global) FS.5c - Percentage of households with a poor food consumption score,0,0,0,0,Percentage,%,9,1,FS.5c,2,,,0,
+213,(Global) FS.5c - Percentage of households with a poor food consumption score,0,0,0,0,Percentage,%,10,1,FS.5c,2,,,0,
+214,(Global) FS.5c - Percentage of households with a poor food consumption score,0,0,0,0,Percentage,%,13,1,FS.5c,2,,,0,
+215,(Global) FS.5a - Percentage of households with an acceptable food consumption score,0,0,0,0,Percentage,%,9,1,FS.5a,2,,,0,
+216,(Global) FS.5a - Percentage of households with an acceptable food consumption score,0,0,0,0,Percentage,%,10,1,FS.5a,2,,,0,
+217,(Global) FS.5a - Percentage of households with an acceptable food consumption score,0,0,0,0,Percentage,%,13,1,FS.5a,2,,,0,
+218,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,1,1,AP.6b,1,,,0,
+219,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,8,1,AP.6b,1,,,0,
+220,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,9,1,AP.6b,1,,,0,
+221,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,10,1,AP.6b,1,,,0,
+222,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,11,1,AP.6b,1,,,0,
+223,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,12,1,AP.6b,1,,,0,
+224,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,13,1,AP.6b,1,,,0,
+225,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,15,1,AP.6b,1,,,0,
+226,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,16,1,AP.6b,1,,,0,
+227,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,17,1,AP.6b,1,,,0,
+228,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,18,1,AP.6b,1,,,0,
+229,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,19,1,AP.6b,1,,,0,
+230,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,21,1,AP.6b,1,,,0,
+231,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,22,1,AP.6b,1,,,0,
+232,(Global) AP.6b - AAP - Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,23,1,AP.6b,1,,,0,
+233,(Global) Cash.7 - Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales  compared to before the cash intervention,0,0,0,0,Percentage,%,9,1,Cash.7,2,,,0,
+234,(Global) FS.4 - Percentage of people enabled to meet their basic food needs,0,0,0,0,Percentage,%,9,1,FS.4,2,,,0,
+235,(Global) FS.4 - Percentage of people enabled to meet their basic food needs,0,0,0,0,Percentage,%,10,1,FS.4,2,,,0,
+236,(Global) FS.4 - Percentage of people enabled to meet their basic food needs,0,0,0,0,Percentage,%,13,1,FS.4,2,,,0,
+237,(Global) WS.10 - Percentage of people who are directly utilizing functional handwashing facilities,1,1,1,1,Percentage,%,23,1,WS.10,1,,,0,
+238,"(Global) WS.12 - Percentage of people who are utilizing facilities and services to support environmental health as part of WASH programming (e.g. solid waste management and disposal, drainage, vector control activities etc.)",0,0,0,0,Percentage,%,23,1,WS.12,2,,,0,
+239,"(Global) WS.9a - Percentage of people who report using a safe, dignified and functional sanitation facility with functional handwashing facility (with soap/cleaning agent and water)",0,0,0,0,Percentage,%,23,1,WS.9a,2,,,0,
+240,(Global) N.2b - Percentage of people who were admitted for MAM treatment who recovered (MAM recovery rate),0,0,0,0,Percentage,%,15,1,N.2b,2,,,0,
+241,(Global) N.3b - Percentage of people who were admitted for SAM treatment who recovered (SAM recovery rate),0,0,0,0,Percentage,%,15,1,N.3b,2,,,0,
+242,(Global) WS.20 - Percentage of people with improved knowledge that demonstrate safe hygiene practices that have received hygiene promotion and/or distribution of hygiene items/materials,0,0,0,0,Percentage,%,23,1,WS.20,2,,,0,
+243,(Global) H.5 - Percentage of public health alerts generated through community-based and/or health-facility-based  surveillance or alert systems investigated within 24 hours,0,0,0,0,Alerts,Alerts,11,1,H.5,1,,,0,
+244,(Global) CS.9 - Percentage of service requests that have been completed,0,0,0,0,Percentage,%,2,1,CS.9,1,,,0,
+245,(Global) CS.9 - Percentage of service requests that have been completed,0,0,0,0,Percentage,%,4,1,CS.9,1,,,0,
+246,(Global) CS.9 - Percentage of service requests that have been completed,0,0,0,0,Percentage,%,5,1,CS.9,1,,,0,
+247,(Global) CS.9 - Percentage of service requests that have been completed,0,0,0,0,Percentage,%,6,1,CS.9,1,,,0,
+248,(Global) CS.5 - Percentage of users reported satisfied with services provided,0,0,0,0,Percentage,%,2,1,CS.5,1,,,0,
+249,(Global) CS.5 - Percentage of users reported satisfied with services provided,0,0,0,0,Percentage,%,4,1,CS.5,1,,,0,
+250,(Global) CS.5 - Percentage of users reported satisfied with services provided,0,0,0,0,Percentage,%,5,1,CS.5,1,,,0,
+251,(Global) CS.5 - Percentage of users reported satisfied with services provided,0,0,0,0,Percentage,%,6,1,CS.5,1,,,0,
+252,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,1,1,Cash.6,1,,,0,
+253,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,8,1,Cash.6,1,,,0,
+254,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,9,1,Cash.6,1,,,0,
+255,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,10,1,Cash.6,1,,,0,
+256,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,11,1,Cash.6,1,,,0,
+257,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,12,1,Cash.6,1,,,0,
+258,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,13,1,Cash.6,1,,,0,
+259,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,15,1,Cash.6,1,,,0,
+260,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,16,1,Cash.6,1,,,0,
+261,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,17,1,Cash.6,1,,,0,
+262,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,18,1,Cash.6,1,,,0,
+263,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,19,1,Cash.6,1,,,0,
+264,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,21,1,Cash.6,1,,,0,
+265,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,22,1,Cash.6,1,,,0,
+266,(Global) Cash.6 - Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,23,1,Cash.6,1,,,0,
+267,(Global) H.6 - Proportion of functional health facilities sharing timely reports,0,0,0,0,Percentage,%,11,1,H.6,1,,,0,
+268,(Global) H.6 - Proportion of functional health facilities sharing timely reports,0,0,0,0,Percentage,%,12,1,H.6,1,,,0,
+269,(Global) Ag.5 - Quantity of animal feed distributed in MT,0,0,0,0,MT,MT,9,1,Ag.5,1,,,0,
+270,(Global) FN.1b - Quantity of food assistance distributed in MT,0,0,0,0,MT,MT,10,1,FN.1b,1,,,0,
+271,(Global) FN.1b - Quantity of food assistance distributed in MT,0,0,0,0,MT,MT,15,1,FN.1b,1,,,0,
+272,(Global) CS.4 - Total number of passengers transported per project,0,0,0,0,People,People,2,1,CS.4,1,,,0,
+273,(Global) CS.4 - Total number of passengers transported per project,0,0,0,0,People,People,4,1,CS.4,1,,,0,
+274,(Global) CS.4 - Total number of passengers transported per project,0,0,0,0,People,People,5,1,CS.4,1,,,0,
+275,(Global) CS.4 - Total number of passengers transported per project,0,0,0,0,People,People,6,1,CS.4,1,,,0,
+276,"(Global) CS.2 - Total weight of cargo transported by land, sea or air in MT per project",0,0,0,0,MT,MT,2,1,CS.2,1,,,0,
+277,"(Global) CS.2 - Total weight of cargo transported by land, sea or air in MT per project",0,0,0,0,MT,MT,4,1,CS.2,1,,,0,
+278,"(Global) CS.2 - Total weight of cargo transported by land, sea or air in MT per project",0,0,0,0,MT,MT,5,1,CS.2,1,,,0,
+279,"(Global) CS.2 - Total weight of cargo transported by land, sea or air in MT per project",0,0,0,0,MT,MT,6,1,CS.2,1,,,0,
+280,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,1,1,AP.7,1,,,0,
+281,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,8,1,AP.7,1,,,0,
+282,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,9,1,AP.7,1,,,0,
+283,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,10,1,AP.7,1,,,0,
+284,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,11,1,AP.7,1,,,0,
+285,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,12,1,AP.7,1,,,0,
+286,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,13,1,AP.7,1,,,0,
+287,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,15,1,AP.7,1,,,0,
+288,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,16,1,AP.7,1,,,0,
+289,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,17,1,AP.7,1,,,0,
+290,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,18,1,AP.7,1,,,0,
+291,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,19,1,AP.7,1,,,0,
+292,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,21,1,AP.7,1,,,0,
+293,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,22,1,AP.7,1,,,0,
+294,(Global) AP.7 - AAP - Number of community-based complaints\feedback mechanisms established,0,0,0,0,Mechanisms,Mechanisms,23,1,AP.7,1,,,0,
+295,(Global) FS.3 - Average reduced Coping Strategies Index (rCSI),0,0,0,0,Decimal,Decimal,9,1,FS.3,2,,,0,
+296,(Global) FS.3 - Average reduced Coping Strategies Index (rCSI),0,0,0,0,Decimal,Decimal,10,1,FS.3,2,,,0,
+297,(Global) FS.3 - Average reduced Coping Strategies Index (rCSI),0,0,0,0,Decimal,Decimal,13,1,FS.3,2,,,0,
+298,(Global) H.1a - Number of emergency health kits delivered to healthcare facilities,0,0,0,0,Kits,Kits,11,1,H.1a,1,,,0,
+299,(Global) H.1a - Number of emergency health kits delivered to healthcare facilities,0,0,0,0,Kits,Kits,12,1,H.1a,1,,,0,
+300,"(Global) PG.1 - Number of human rights and/or protection monitoring missions, analyses and/or reports that inform the  humanitarian response",0,0,0,0,Report,Report,16,1,PG.1,1,,,0,
+301,(Global) RH.1 - Number of births attended by skilled health personnel,0,0,0,0,Births,Births,11,1,RH.1,1,,,0,
+302,(Global) RH.1 - Number of births attended by skilled health personnel,0,0,0,0,Births,Births,12,1,RH.1,1,,,0,
+303,(Global) SN.1b - Number of in-kind shelter kits distributed,0,0,0,0,Kits,Kits,22,1,SN.1b,1,,,0,
+304,(Global) SN.2b - Number of in-kind NFI kits distributed,0,0,0,0,Kits,Kits,22,1,SN.2b,1,,,0,
+305,(Global) SP.1a - Number of menstrual hygiene management kits and/or dignity kits distributed,0,0,0,0,Kits,Kits,12,1,SP.1a,1,,,0,
+306,(Global) SP.1a - Number of menstrual hygiene management kits and/or dignity kits distributed,0,0,0,0,Kits,Kits,18,1,SP.1a,1,,,0,
+307,(Global) SP.2a - Number of inter-agency emergency reproductive health kits delivered,0,0,0,0,Kits,Kits,12,1,SP.2a,1,,,0,
+308,(Global) SP.2a - Number of inter-agency emergency reproductive health kits delivered,0,0,0,0,Kits,Kits,18,1,SP.2a,1,,,0,
+309,(Global) WS.16b - Number of WASH/hygiene kits distributed,0,0,0,0,Kits,Kits,23,1,WS.16b,1,,,0,
+310,"(Global) Number of climate-smart and/or sustainable communal sanitation facilities (e.g., latrines) and/or climate-smart and/or sustainable communal bathing facilities constructed or rehabilitated",0,0,0,0,Number,number,23,1,WS.22,2,,,0,
+311,"(Global) Number of climate-smart and/or sustainable communal water points (e.g., wells, boreholes, water taps stands, systems) constructed and/or rehabilitated",0,0,0,0,Number,number,23,1,WS.24,2,,,0,
+312,"(Global) Number of climate-smart and/or sustainable household sanitation facilities (e.g., latrines) and/or climate-smart and/or sustainable household bathing facilities constructed or rehabilitated",0,0,0,0,Number,number,23,1,WS.23,2,,,0,
+313,(Global) Number of climate-smart and/or sustainable in-kind shelter kits or other shelter solutions distributed,0,0,0,0,Number,number,14,1,SN.9b,2,,,0,
+314,(Global) Number of climate-smart and/or sustainable in-kind shelter kits or other shelter solutions distributed,0,0,0,0,Number,number,22,1,SN.9b,2,,,0,
+315,(Global) Number of climate-smart and/or sustainable irrigation systems constructed or rehabilitated,0,0,0,0,Number,number,9,1,Ag.10,2,,,0,
+316,(Global) Number of climate-smart and/or sustainable irrigation systems constructed or rehabilitated,0,0,0,0,Number,number,10,1,Ag.10,2,,,0,
+317,(Global) Number of in-kind climate-smart and/or sustainable NFI kits distributed,0,0,0,0,Number,number,14,1,SN.10b,2,,,0,
+318,(Global) Number of in-kind climate-smart and/or sustainable NFI kits distributed,0,0,0,0,Number,number,22,1,SN.10b,2,,,0,
+319,(Global) Number of organizations supported with emergency telecommunications services,0,0,0,0,Number,number,2,1,CS.11,2,,,0,
+320,(Global) Number of organizations supported with emergency telecommunications services,0,0,0,0,Number,number,3,1,CS.11,2,,,0,
+321,(Global) Number of organizations supported with emergency telecommunications services,0,0,0,0,Number,number,4,1,CS.11,2,,,0,
+322,(Global) Number of organizations supported with emergency telecommunications services,0,0,0,0,Number,number,5,1,CS.11,2,,,0,
+323,(Global) Number of organizations supported with emergency telecommunications services,0,0,0,0,Number,number,6,1,CS.11,2,,,0,
+324,(Global) Number of organizations supported with logistics services,0,0,0,0,Number,number,2,1,CS.10,2,,,0,
+325,(Global) Number of organizations supported with logistics services,0,0,0,0,Number,number,3,1,CS.10,2,,,0,
+326,(Global) Number of organizations supported with logistics services,0,0,0,0,Number,number,4,1,CS.10,2,,,0,
+327,(Global) Number of organizations supported with logistics services,0,0,0,0,Number,number,5,1,CS.10,2,,,0,
+328,(Global) Number of organizations supported with logistics services,0,0,0,0,Number,number,6,1,CS.10,2,,,0,
+329,(Global) Number of people benefitting from vector-borne disease control activities (incl. malaria),1,1,1,1,People,People,11,1,H.13,2,,,0,
+330,(Global) Number of people benefitting from waterborne disease control activities (incl. acute watery diarrhea and cholera),1,1,1,1,People,People,11,1,H.12,2,,,0,
+331,(Global) Number of people receiving climate-smart and/or sustainable in-kind shelter assistance,1,1,1,1,People,People,14,1,SN.9a,2,,,0,
+332,(Global) Number of people receiving climate-smart and/or sustainable in-kind shelter assistance,1,1,1,1,People,People,22,1,SN.9a,2,,,0,
+333,(Global) Number of people receiving fishing inputs (items/packages/kits),1,1,1,1,People,People,9,1,Ag.9,2,,,0,
+334,(Global) Number of people receiving fishing inputs (items/packages/kits),1,1,1,1,People,People,10,1,Ag.9,2,,,0,
+335,(Global) Number of people receiving in-kind climate-smart and/or sustainable NFI assistance,1,1,1,1,People,People,14,1,SN.10a,2,,,0,
+336,(Global) Number of people receiving in-kind climate-smart and/or sustainable NFI assistance,1,1,1,1,People,People,22,1,SN.10a,2,,,0,
+337,"(Global) Number of people receiving training on climate-smart and/or sustainable agriculture, livestock management, and/or fishing skills, practices and/or technologies",1,1,1,1,People,People,9,1,Ag.8,2,,,0,
+338,"(Global) Number of people receiving training on climate-smart and/or sustainable agriculture, livestock management, and/or fishing skills, practices and/or technologies",1,1,1,1,People,People,10,1,Ag.8,2,,,0,
+339,"(Global) Number of climate-smart and/or sustainable communal sanitation facilities (e.g., latrines) and/or climate-smart and/or sustainable communal bathing facilities constructed or rehabilitated",0,0,0,0,Number,number,23,1,WS.22,1,,,0,
+340,"(Global) Number of climate-smart and/or sustainable communal water points (e.g., wells, boreholes, water taps stands, systems) constructed and/or rehabilitated",0,0,0,0,Number,number,23,1,WS.24,1,,,0,
+341,"(Global) Number of climate-smart and/or sustainable household sanitation facilities (e.g., latrines) and/or climate-smart and/or sustainable household bathing facilities constructed or rehabilitated",0,0,0,0,Number,number,23,1,WS.23,1,,,0,
+342,(Global) Number of climate-smart and/or sustainable in-kind shelter kits or other shelter solutions distributed,0,0,0,0,Number,number,14,1,SN.9b,1,,,0,
+343,(Global) Number of climate-smart and/or sustainable in-kind shelter kits or other shelter solutions distributed,0,0,0,0,Number,number,22,1,SN.9b,1,,,0,
+344,(Global) Number of climate-smart and/or sustainable irrigation systems constructed or rehabilitated,0,0,0,0,Number,number,9,1,Ag.10,1,,,0,
+345,(Global) Number of climate-smart and/or sustainable irrigation systems constructed or rehabilitated,0,0,0,0,Number,number,10,1,Ag.10,1,,,0,
+346,(Global) Number of in-kind climate-smart and/or sustainable NFI kits distributed,0,0,0,0,Number,number,14,1,SN.10b,1,,,0,
+347,(Global) Number of in-kind climate-smart and/or sustainable NFI kits distributed,0,0,0,0,Number,number,22,1,SN.10b,1,,,0,
+348,(Global) Number of organizations supported with emergency telecommunications services,0,0,0,0,Number,number,2,1,CS.11,1,,,0,
+349,(Global) Number of organizations supported with emergency telecommunications services,0,0,0,0,Number,number,3,1,CS.11,1,,,0,
+350,(Global) Number of organizations supported with emergency telecommunications services,0,0,0,0,Number,number,4,1,CS.11,1,,,0,
+351,(Global) Number of organizations supported with emergency telecommunications services,0,0,0,0,Number,number,5,1,CS.11,1,,,0,
+352,(Global) Number of organizations supported with emergency telecommunications services,0,0,0,0,Number,number,6,1,CS.11,1,,,0,
+353,(Global) Number of organizations supported with logistics services,0,0,0,0,Number,number,2,1,CS.10,1,,,0,
+354,(Global) Number of organizations supported with logistics services,0,0,0,0,Number,number,3,1,CS.10,1,,,0,
+355,(Global) Number of organizations supported with logistics services,0,0,0,0,Number,number,4,1,CS.10,1,,,0,
+356,(Global) Number of organizations supported with logistics services,0,0,0,0,Number,number,5,1,CS.10,1,,,0,
+357,(Global) Number of organizations supported with logistics services,0,0,0,0,Number,number,6,1,CS.10,1,,,0,
+358,(Global) Number of people benefitting from vector-borne disease control activities (incl. malaria),1,1,1,1,People,People,11,1,H.13,1,,,0,
+359,(Global) Number of people benefitting from waterborne disease control activities (incl. acute watery diarrhea and cholera),1,1,1,1,People,People,11,1,H.12,1,,,0,
+360,(Global) Number of people receiving climate-smart and/or sustainable in-kind shelter assistance,1,1,1,1,People,People,14,1,SN.9a,1,,,0,
+361,(Global) Number of people receiving climate-smart and/or sustainable in-kind shelter assistance,1,1,1,1,People,People,22,1,SN.9a,1,,,0,
+362,(Global) Number of people receiving fishing inputs (items/packages/kits),1,1,1,1,People,People,9,1,Ag.9,1,,,0,
+363,(Global) Number of people receiving fishing inputs (items/packages/kits),1,1,1,1,People,People,10,1,Ag.9,1,,,0,
+364,(Global) Number of people receiving in-kind climate-smart and/or sustainable NFI assistance,1,1,1,1,People,People,14,1,SN.10a,1,,,0,
+365,(Global) Number of people receiving in-kind climate-smart and/or sustainable NFI assistance,1,1,1,1,People,People,22,1,SN.10a,1,,,0,
+366,"(Global) Number of people receiving training on climate-smart and/or sustainable agriculture, livestock management, and/or fishing skills, practices and/or technologies",1,1,1,1,People,People,9,1,Ag.8,1,,,0,
+367,"(Global) Number of people receiving training on climate-smart and/or sustainable agriculture, livestock management, and/or fishing skills, practices and/or technologies",1,1,1,1,People,People,10,1,Ag.8,1,,,0,
+368,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,1,1,AP.4b.1,2,,,0,
+369,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,8,1,AP.4b.1,2,,,0,
+370,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,9,1,AP.4b.1,2,,,0,
+371,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,10,1,AP.4b.1,2,,,0,
+372,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,11,1,AP.4b.1,2,,,0,
+373,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,12,1,AP.4b.1,2,,,0,
+374,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,13,1,AP.4b.1,2,,,0,
+375,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,15,1,AP.4b.1,2,,,0,
+376,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,16,1,AP.4b.1,2,,,0,
+377,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,17,1,AP.4b.1,2,,,0,
+378,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,18,1,AP.4b.1,2,,,0,
+379,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,19,1,AP.4b.1,2,,,0,
+380,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,21,1,AP.4b.1,2,,,0,
+381,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,22,1,AP.4b.1,2,,,0,
+382,"(Global) AP.4b.1 - AAP - Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,23,1,AP.4b.1,2,,,0,
+383,"(Global)  (PRO/C-CA31/PH.1)  Number of individuals who received emergency assistance following forced eviction, land/resource grabs, or other dispossession events.",1,1,1,1,Individuals,Individuals,19,1,PH.1,1,3,105,1,1
+384,(Global)  (FSC/C-CA4/Ag.1)  Number of people receiving agricultural inputs (items/packages/kits),1,1,1,1,Individuals,Individuals,10,1,Ag.1,1,3,35,1,1
+385,"(Global)  (FSC/C-CA5/Ag.2)  Number of animals vaccinated, dewormed and/or treated",0,0,0,0,Animals,Animals,10,1,Ag.2,1,3,36,0,1
+386,(Global)  (FSC/C-CA5/Ag.3)  Number of people receiving livestock inputs (animal feed/live animals/kits/packages),1,1,1,1,Individuals,Individuals,10,1,Ag.3,1,3,36,1,1
+387,(Global)  (FSC/C-CA5/Ag.4)  Number of animals distributed,0,0,0,0,Animals,Animals,10,1,Ag.4,1,3,36,0,1
+388,(Global)  (FSC/C-CA5/Ag.5)  Quantity of animal feed distributed in MT,0,0,0,0,MT,MT,10,1,Ag.5,1,3,36,0,1
+389,(Global)  (FSC/C-CA4/Ag.9)  Number of people receiving fishing inputs (items/packages/kits),1,1,1,1,Individuals,Individuals,10,1,Ag.9,1,3,35,1,1
+390,(Global)  (FSC/C-CA6/Ag.a)  Number of individuals supported with emergency micro-gardening or micro-livestock inputs,1,1,1,1,Individuals,Individuals,10,1,Ag.a,1,3,37,0,1
+391,(Global)  (FSC/C-CA6/Ag.b)  Number of individuals receiving fuel-efficient stoves or SAFE-related energy support.,1,1,1,1,Individuals,Individuals,10,1,Ag.b,1,3,37,0,1
+392,(Global)  (FSC/C-CA7/Ag.c)  Number of individuals benefiting from emergency plant pest or disease control inputs or services,1,1,1,1,Individuals,Individuals,10,1,Ag.c,1,3,38,0,1
+393,"(Global)  (FSC/C-CA8/Ag.d)  Number of individuals benefiting from restored or protected productive assets (e.g., irrigation repairs, embankments, drainage)",1,1,1,1,Individuals,Individuals,10,1,Ag.d,1,3,39,0,1
+394,"(Global)  (FSC/C-CA9/Ag.g)  Number of individuals supported with emergency food storage solutions (hermetic bags, silos, bins)",1,1,1,1,Individuals,Individuals,10,1,Ag.g,1,3,40,0,1
+395,(Global)  (FSC/C-CA5/Ag.h)  Number of households receiving improved animal feed/fodder support,0,0,0,0,Households,Households,10,0,Ag.h,1,3,36,0,1
+396,(Global)  (CCM/C-CA1/AS.1)  Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,1,1,AS.1,1,3,2,1,1
+397,(Global)  (LSV/C-CA1/AS.1)  Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,4,1,AS.1,1,3,11,1,1
+398,(Global)  (LSV/C-CA1/AS.1)  Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,6,1,AS.1,1,3,14,1,1
+399,(Global)  (FSC/C-CA1/AS.1)  Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,10,1,AS.1,1,3,30,1,1
+400,(Global)  (HEA/C-CA1/AS.1)  Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,11,1,AS.1,1,3,42,1,1
+401,(Global)  (MPC/C-CA1/AS.1)  Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,13,1,AS.1,1,3,58,1,1
+402,(Global)  (NUT/C-CA1/AS.1)  Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,15,1,AS.1,1,3,62,1,1
+403,(Global)  (PRO/C-CA1/AS.1)  Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,16,1,AS.1,1,3,70,1,1
+404,(Global)  (PRO/C-CA1/AS.1)  Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,17,1,AS.1,1,3,82,1,1
+405,(Global)  (PRO/C-CA1/AS.1)  Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,18,1,AS.1,1,3,93,1,1
+406,(Global)  (PRO/C-CA1/AS.1)  Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,19,1,AS.1,1,3,102,1,1
+407,(Global)  (PRO/C-CA1/AS.1)  Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,21,1,AS.1,1,3,106,1,1
+408,(Global)  (SHL/C-CA1/AS.1)  Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,22,1,AS.1,1,3,113,1,1
+409,(Global)  (WSH/C-CA1/AS.1)  Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,23,1,AS.1,1,3,120,1,1
+410,(Global)  (CCM/C-CA2/AS.2)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,1,1,AS.2,1,3,4,0,1
+411,(Global)  (LSV/C-CA2/AS.2)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,4,1,AS.2,1,3,12,0,1
+412,(Global)  (LSV/C-CA2/AS.2)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,6,1,AS.2,1,3,17,0,1
+413,(Global)  (FSC/C-CA2/AS.2)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,10,1,AS.2,1,3,32,0,1
+414,(Global)  (HEA/C-CA2/AS.2)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,11,1,AS.2,1,3,48,0,1
+415,(Global)  (MPC/C-CA2/AS.2)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,13,1,AS.2,1,3,60,0,1
+416,(Global)  (NUT/C-CA2/AS.2)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,15,1,AS.2,1,3,63,0,1
+417,(Global)  (PRO/C-CA2/AS.2)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,16,1,AS.2,1,3,78,0,1
+418,(Global)  (PRO/C-CA2/AS.2)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,17,1,AS.2,1,3,83,0,1
+419,(Global)  (PRO/C-CA2/AS.2)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,18,1,AS.2,1,3,97,0,1
+420,(Global)  (PRO/C-CA2/AS.2)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,19,1,AS.2,1,3,103,0,1
+421,(Global)  (PRO/C-CA2/AS.2)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,21,1,AS.2,1,3,107,0,1
+422,(Global)  (SHL/C-CA2/AS.2)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,22,1,AS.2,1,3,115,0,1
+423,(Global)  (WSH/C-CA2/AS.2)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,23,1,AS.2,1,3,123,0,1
+424,(Global)  (CCM/C-CA3/AS.3)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,1,0,AS.3,1,3,6,0,1
+425,(Global)  (LSV/C-CA3/AS.3)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,4,0,AS.3,1,3,13,0,1
+426,(Global)  (LSV/C-CA3/AS.3)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,6,0,AS.3,1,3,18,0,1
+427,(Global)  (FSC/C-CA3/AS.3)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,10,0,AS.3,1,3,33,0,1
+428,(Global)  (HEA/C-CA3/AS.3)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,11,0,AS.3,1,3,50,0,1
+429,(Global)  (MPC/C-CA3/AS.3)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,13,0,AS.3,1,3,61,0,1
+430,(Global)  (NUT/C-CA3/AS.3)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,15,0,AS.3,1,3,64,0,1
+431,(Global)  (PRO/C-CA3/AS.3)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,16,0,AS.3,1,3,79,0,1
+432,(Global)  (PRO/C-CA3/AS.3)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,17,0,AS.3,1,3,91,0,1
+433,(Global)  (PRO/C-CA3/AS.3)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,18,0,AS.3,1,3,101,0,1
+434,(Global)  (PRO/C-CA3/AS.3)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,19,0,AS.3,1,3,104,0,1
+435,(Global)  (PRO/C-CA3/AS.3)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,21,0,AS.3,1,3,108,0,1
+436,(Global)  (SHL/C-CA3/AS.3)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,22,0,AS.3,1,3,116,0,1
+437,(Global)  (WSH/C-CA3/AS.3)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,23,0,AS.3,1,3,124,0,1
+438,(Global)  (CCM/C-CA3/AS.4)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,1,0,AS.4,1,3,6,0,1
+439,(Global)  (LSV/C-CA3/AS.4)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,4,0,AS.4,1,3,13,0,1
+440,(Global)  (LSV/C-CA3/AS.4)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,6,0,AS.4,1,3,18,0,1
+441,(Global)  (FSC/C-CA3/AS.4)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,10,0,AS.4,1,3,33,0,1
+442,(Global)  (HEA/C-CA3/AS.4)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,11,0,AS.4,1,3,50,0,1
+443,(Global)  (MPC/C-CA3/AS.4)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,13,0,AS.4,1,3,61,0,1
+444,(Global)  (NUT/C-CA3/AS.4)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,15,0,AS.4,1,3,64,0,1
+445,(Global)  (PRO/C-CA3/AS.4)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,16,0,AS.4,1,3,79,0,1
+446,(Global)  (PRO/C-CA3/AS.4)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,17,0,AS.4,1,3,91,0,1
+447,(Global)  (PRO/C-CA3/AS.4)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,18,0,AS.4,1,3,101,0,1
+448,(Global)  (PRO/C-CA3/AS.4)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,19,0,AS.4,1,3,104,0,1
+449,(Global)  (PRO/C-CA3/AS.4)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,21,0,AS.4,1,3,108,0,1
+450,(Global)  (SHL/C-CA3/AS.4)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,22,0,AS.4,1,3,116,0,1
+451,(Global)  (WSH/C-CA3/AS.4)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,23,0,AS.4,1,3,124,0,1
+452,(Global)  (CCM/C-CA3/AS.5)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,1,0,AS.5,1,3,6,0,1
+453,(Global)  (LSV/C-CA3/AS.5)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,4,0,AS.5,1,3,13,0,1
+454,(Global)  (LSV/C-CA3/AS.5)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,6,0,AS.5,1,3,18,0,1
+455,(Global)  (FSC/C-CA3/AS.5)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,10,0,AS.5,1,3,33,0,1
+456,(Global)  (HEA/C-CA3/AS.5)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,11,0,AS.5,1,3,50,0,1
+457,(Global)  (MPC/C-CA3/AS.5)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,13,0,AS.5,1,3,61,0,1
+458,(Global)  (NUT/C-CA3/AS.5)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,15,0,AS.5,1,3,64,0,1
+459,(Global)  (PRO/C-CA3/AS.5)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,16,0,AS.5,1,3,79,0,1
+460,(Global)  (PRO/C-CA3/AS.5)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,17,0,AS.5,1,3,91,0,1
+461,(Global)  (PRO/C-CA3/AS.5)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,18,0,AS.5,1,3,101,0,1
+462,(Global)  (PRO/C-CA3/AS.5)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,19,0,AS.5,1,3,104,0,1
+463,(Global)  (PRO/C-CA3/AS.5)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,21,0,AS.5,1,3,108,0,1
+464,(Global)  (SHL/C-CA3/AS.5)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,22,0,AS.5,1,3,116,0,1
+465,(Global)  (WSH/C-CA3/AS.5)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,23,0,AS.5,1,3,124,0,1
+466,"(Global)  (CCM/C-CA3/AS.6)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,1,0,AS.6,1,3,6,0,1
+467,"(Global)  (LSV/C-CA3/AS.6)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,4,0,AS.6,1,3,13,0,1
+468,"(Global)  (LSV/C-CA3/AS.6)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,6,0,AS.6,1,3,18,0,1
+469,"(Global)  (FSC/C-CA3/AS.6)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,10,0,AS.6,1,3,33,0,1
+470,"(Global)  (HEA/C-CA3/AS.6)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,11,0,AS.6,1,3,50,0,1
+471,"(Global)  (MPC/C-CA3/AS.6)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,13,0,AS.6,1,3,61,0,1
+472,"(Global)  (NUT/C-CA3/AS.6)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,15,0,AS.6,1,3,64,0,1
+473,"(Global)  (PRO/C-CA3/AS.6)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,16,0,AS.6,1,3,79,0,1
+474,"(Global)  (PRO/C-CA3/AS.6)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,17,0,AS.6,1,3,91,0,1
+475,"(Global)  (PRO/C-CA3/AS.6)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,18,0,AS.6,1,3,101,0,1
+476,"(Global)  (PRO/C-CA3/AS.6)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,19,0,AS.6,1,3,104,0,1
+477,"(Global)  (PRO/C-CA3/AS.6)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,21,0,AS.6,1,3,108,0,1
+478,"(Global)  (SHL/C-CA3/AS.6)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,22,0,AS.6,1,3,116,0,1
+479,"(Global)  (WSH/C-CA3/AS.6)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,23,0,AS.6,1,3,124,0,1
+480,"(Global)  (CCM/C-CA3/AS.7)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,1,0,AS.7,1,3,6,0,1
+481,"(Global)  (LSV/C-CA3/AS.7)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,4,0,AS.7,1,3,13,0,1
+482,"(Global)  (LSV/C-CA3/AS.7)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,6,0,AS.7,1,3,18,0,1
+483,"(Global)  (FSC/C-CA3/AS.7)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,10,0,AS.7,1,3,33,0,1
+484,"(Global)  (HEA/C-CA3/AS.7)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,11,0,AS.7,1,3,50,0,1
+485,"(Global)  (MPC/C-CA3/AS.7)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,13,0,AS.7,1,3,61,0,1
+486,"(Global)  (NUT/C-CA3/AS.7)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,15,0,AS.7,1,3,64,0,1
+487,"(Global)  (PRO/C-CA3/AS.7)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,16,0,AS.7,1,3,79,0,1
+488,"(Global)  (PRO/C-CA3/AS.7)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,17,0,AS.7,1,3,91,0,1
+489,"(Global)  (PRO/C-CA3/AS.7)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,18,0,AS.7,1,3,101,0,1
+490,"(Global)  (PRO/C-CA3/AS.7)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,19,0,AS.7,1,3,104,0,1
+491,"(Global)  (PRO/C-CA3/AS.7)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,21,0,AS.7,1,3,108,0,1
+492,"(Global)  (SHL/C-CA3/AS.7)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,22,0,AS.7,1,3,116,0,1
+493,"(Global)  (WSH/C-CA3/AS.7)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,23,0,AS.7,1,3,124,0,1
+494,(Global)  (CCM/C-CA3/AS.8)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,1,1,AS.8,1,3,6,0,1
+495,(Global)  (LSV/C-CA3/AS.8)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,4,1,AS.8,1,3,13,0,1
+496,(Global)  (LSV/C-CA3/AS.8)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,6,1,AS.8,1,3,18,0,1
+497,(Global)  (FSC/C-CA3/AS.8)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,10,1,AS.8,1,3,33,0,1
+498,(Global)  (HEA/C-CA3/AS.8)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,11,1,AS.8,1,3,50,0,1
+499,(Global)  (MPC/C-CA3/AS.8)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,13,1,AS.8,1,3,61,0,1
+500,(Global)  (NUT/C-CA3/AS.8)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,15,1,AS.8,1,3,64,0,1
+501,(Global)  (PRO/C-CA3/AS.8)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,16,1,AS.8,1,3,79,0,1
+502,(Global)  (PRO/C-CA3/AS.8)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,17,1,AS.8,1,3,91,0,1
+503,(Global)  (PRO/C-CA3/AS.8)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,18,1,AS.8,1,3,101,0,1
+504,(Global)  (PRO/C-CA3/AS.8)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,19,1,AS.8,1,3,104,0,1
+505,(Global)  (PRO/C-CA3/AS.8)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,21,1,AS.8,1,3,108,0,1
+506,(Global)  (SHL/C-CA3/AS.8)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,22,1,AS.8,1,3,116,0,1
+507,(Global)  (WSH/C-CA3/AS.8)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,23,1,AS.8,1,3,124,0,1
+508,(Global)  (CCM/C-CA3/AS.9)  Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,1,1,AS.9,1,3,6,0,1
+509,(Global)  (LSV/C-CA3/AS.9)  Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,4,1,AS.9,1,3,13,0,1
+510,(Global)  (LSV/C-CA3/AS.9)  Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,6,1,AS.9,1,3,18,0,1
+511,(Global)  (FSC/C-CA3/AS.9)  Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,10,1,AS.9,1,3,33,0,1
+512,(Global)  (HEA/C-CA3/AS.9)  Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,11,1,AS.9,1,3,50,0,1
+513,(Global)  (MPC/C-CA3/AS.9)  Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,13,1,AS.9,1,3,61,0,1
+514,(Global)  (NUT/C-CA3/AS.9)  Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,15,1,AS.9,1,3,64,0,1
+515,(Global)  (PRO/C-CA3/AS.9)  Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,16,1,AS.9,1,3,79,0,1
+516,(Global)  (PRO/C-CA3/AS.9)  Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,17,1,AS.9,1,3,91,0,1
+517,(Global)  (PRO/C-CA3/AS.9)  Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,18,1,AS.9,1,3,101,0,1
+518,(Global)  (PRO/C-CA3/AS.9)  Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,19,1,AS.9,1,3,104,0,1
+519,(Global)  (PRO/C-CA3/AS.9)  Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,21,1,AS.9,1,3,108,0,1
+520,(Global)  (SHL/C-CA3/AS.9)  Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,22,1,AS.9,1,3,116,0,1
+521,(Global)  (WSH/C-CA3/AS.9)  Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,23,1,AS.9,1,3,124,0,1
+522,(Global)  (PRO/C-CA21/CC.1)  Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,18,1,CC.1,1,3,99,0,1
+523,(Global)  (PRO/C-CA25/CC.4)  Number of affected people trainined and/or who participated in information or awareness sessions,1,1,1,1,Individuals,Individuals,17,1,CC.4,1,3,86,0,1
+524,(Global)  (CCM/C-CA4/CM.2)  Number of displacement sites with inclusive and representative (incl. gender-responsive) governance structures,0,0,0,0,Sites,Sites,1,1,CM.2,1,3,7,0,1
+525,(Global)  (CCM/C-CA1/CM.3)  Number of displacement sites with physical site improvements,0,0,0,0,Sites,Sites,1,1,CM.3,1,3,1,0,1
+526,(Global)  (CCM/C-CA1/CM.8)  Number of people in displacement sites with physical site improvements,1,1,1,1,Individuals,Individuals,1,1,CM.8,1,3,1,1,1
+527,(Global)  (CCM/C-CA2/CM.a)  Number of displacement sites with population registration activities,1,1,1,1,Individuals,Individuals,1,1,CM.a,1,3,3,0,1
+528,(Global)  (CCM/C-CA3/CM.b)  Number of individuals supported to safely relocate or voluntarily return,1,1,1,1,Individuals,Individuals,1,1,CM.b,1,3,5,1,1
+529,"(Global)  (LSV/C-CA1/CS.a)  Number of affected people who accessed two-way communication services (hotlines, Wi-Fi hubs, feedback tools)",1,1,1,1,Individuals,Individuals,4,0,CM.c,1,3,9,0,1
+530,(Global)  (CCM/C-CA4/CM.c)  Number of displacement sites with formal feedback mechanisms in place,0,0,0,0,Cases,Cases,1,1,CM.c,1,3,8,0,1
+531,"(Global)  (PRO/C-CA9/CP.3)  Number of children receiving protection support (e.g. family tracing, reunification, reintegration, case management services, etc)",1,1,1,1,Individuals,Individuals,16,1,CP.3,1,3,81,1,1
+532,"(Global)  (PRO/C-CA27/CP.3)  Number of children receiving protection support (e.g. family tracing, reunification, reintegration, case management services, etc)",1,1,1,1,Individuals,Individuals,17,1,CP.3,1,3,88,1,1
+533,(Global)  (PRO/C-CA9/CP.4)  Number of people accessing protection activities and/or services through child-friendly spaces,1,1,1,1,Individuals,Individuals,16,1,CP.4,1,3,81,1,1
+534,(Global)  (PRO/C-CA26/CP.4)  Number of people accessing protection activities and/or services through child-friendly spaces,1,1,1,1,Individuals,Individuals,17,1,CP.4,1,3,87,1,1
+535,(Global)  (PRO/C-CA9/CP.5)  Number of child-friendly spaces established and/or rehabilitated,0,0,1,1,Child friendly space,Child friendly space,16,1,CP.5,1,3,81,0,1
+536,(Global)  (LSV/C-CA2/CS.10)  Number of organizations supported with logistics services,0,0,0,0,Organizations,Organizations,6,0,CS.10,1,3,16,0,1
+537,(Global)  (LSV/C-CA1/CS.11)  Number of organizations supported with emergency telecommunications services,0,0,0,0,Organizations,Organizations,4,0,CS.11,1,3,10,0,1
+538,"(Global)  (LSV/C-CA1/CS.2)  Total weight of cargo transported by land, sea or air in MT per project",0,0,0,0,MT,MT,6,0,CS.2,1,3,15,0,1
+539,(Global)  (LSV/C-CA1/CS.4)  Total number of passengers transported per project,1,1,1,1,Individuals,Individuals,6,0,CS.4,1,3,15,0,1
+540,(Global)  (LSV/C-CA1/CS.5)  Percentage of users reported satisfied with services provided,0,0,0,0,Percentage,%,6,0,CS.5,1,3,15,0,1
+541,(Global)  (LSV/C-CA1/CS.9)  Percentage of service requests that have been completed,0,0,0,0,Percentage,%,6,0,CS.9,1,3,15,0,1
+542,(Global)  (FSC/C-CA10/Ed.a)  Number of children benefitting from school feeding programme (if not already taken into account by other Food Security indicators),1,1,1,1,Individuals,Individuals,10,1,Ed.a,1,3,31,0,1
+543,(Global)  (FSC/C-CA3/FN.1a)  Number of people receiving in-kind food assistance,1,1,1,1,Individuals,Individuals,10,1,FN.1a,1,3,34,1,1
+544,(Global)  (FSC/C-CA3/FN.1b)  Quantity of food assistance distributed in MT,0,0,0,0,MT,MT,10,1,FN.1b,1,3,34,0,1
+545,(Global)  (FSC/C-CA3/FN.a)  Number of people receiving recurrent cash transfers or vouchers,1,1,1,1,Individuals,Individuals,10,0,FN.a,1,3,34,1,2
+546,(Global)  (HEA/C-CA2/H.10)  Number of people referred to higher level and/or specialized health services,1,1,1,1,Individuals,Individuals,11,1,H.10,1,3,47,0,1
+547,(Global)  (HEA/C-CA9/H.12)  Number of people benefitting from waterborne disease control activities (incl. acute watery diarrhea and cholera),1,1,1,1,Individuals,Individuals,11,1,H.12,1,3,56,1,1
+548,(Global)  (HEA/C-CA9/H.13)  Number of people benefitting from vector-borne disease control activities (incl. malaria),1,1,1,1,Individuals,Individuals,11,1,H.13,1,3,56,1,1
+549,(Global)  (WSH/C-CA9/H.13)  Number of people benefitting from vector-borne disease control activities (incl. malaria),1,1,1,1,Individuals,Individuals,23,1,H.13,1,3,129,1,1
+550,(Global)  (HEA/C-CA8/H.1a)  Number of emergency health kits delivered to healthcare facilities,0,0,0,0,Health Kits,Health Kits,11,1,H.1a,1,3,55,0,1
+551,(Global)  (HEA/C-CA6/H.2)  Number of people receiving surgical procedures for trauma,1,1,1,1,Individuals,Individuals,11,1,H.2,1,3,53,1,1
+552,(Global)  (HEA/C-CA1/H.7)  Number of functional health facilities supported,0,0,0,0,Health Facilities,Health Facilities,11,1,H.7,1,3,41,0,1
+553,(Global)  (HEA/C-CA1/H.8)  Number of primary healthcare consultations provided,0,0,0,0,Consultations,Consultations,11,1,H.8,1,3,41,1,1
+554,(Global)  (HEA/C-CA13/H.9)  Number of people provided with mental health and/or psycho-social support services,1,1,1,1,Individuals,Individuals,11,1,H.9,1,3,46,1,1
+555,(Global)  (HEA/C-CA3/H.a)  Number of frontline or community health workers trained/oriented on emergency surveillance or reporting,1,1,1,1,Individuals,Individuals,11,1,H.a,1,3,49,0,1
+556,(Global)  (WSH/C-CA10/H.a)  Number of individuals benefiting from improved solid waste management services.,1,1,1,1,Individuals,Individuals,23,1,H.a,1,3,121,1,1
+557,(Global)  (WSH/C-CA11/H.b)  Number of individuals benefiting from drainage clearance or flood-risk reduction activities.,1,1,1,1,Individuals,Individuals,23,1,H.b,1,3,122,0,1
+558,(Global)  (HEA/C-CA4/H.b)  Number of individuals screened for epidemic-prone diseases,1,1,1,1,Individuals,Individuals,11,1,H.b,1,3,51,0,1
+559,(Global)  (HEA/C-CA4/H.c)  Number of frontline health workers trained on outbreak detection and response,1,1,1,1,Individuals,Individuals,11,1,H.c,1,3,51,0,1
+560,(Global)  (HEA/C-CA5/H.e)  Number of people vaccinated - DTP 3 (i.e. third dose only),0,0,0,0,People,People,11,1,H.e,1,3,52,1,1
+561,(Global)  (HEA/C-CA9/H.f)  Number of people vaccinated - Measles containing  vaccine,1,1,1,1,Individuals,Individuals,11,1,H.f,1,3,56,1,1
+562,(Global)  (HEA/C-CA12/H.d)  Number of individuals with life-threatening chronic conditions receiving emergency medication or treatment,1,1,1,1,Individuals,Individuals,11,1,H.d,1,3,45,1,1
+563,(Global)  (MPC/C-CA1/MPC.a)  Number of households having received Multi-Purpose Cash (MPC),0,0,0,0,Households,Households,13,0,MPC.a,1,3,,1,1
+564,(Global)  (MPC/C-CA2/MPC.b)  Number of groups having received Group Cash Transfers (GCTs),0,0,0,0,Groups,Groups,13,1,MPC.b,1,3,59,0,1
+565,(Global)  (NUT/C-CA6/N.1)  Number of people receiving supplementary feeding (MAM prevention),1,1,1,1,Individuals,Individuals,15,1,N.1,1,3,68,1,1
+566,(Global)  (NUT/C-CA5/N.2a)  Number of people admitted in MAM treatment programme,1,1,1,1,Individuals,Individuals,15,1,N.2a,1,3,67,1,1
+567,(Global)  (NUT/C-CA5/N.3a)  Number of people admitted to SAM treatment programme (therapeutic feeding),1,1,1,1,Individuals,Individuals,15,1,N.3a,1,3,67,1,1
+568,(Global)  (NUT/C-CA3/N.4)  Number of people screened for acute malnutrition,1,1,1,1,Individuals,Individuals,15,1,N.4,1,3,65,0,1
+569,(Global)  (NUT/C-CA7/N.5)  Number of people receiving vitamins and/or micronutrient supplements,1,1,1,1,Individuals,Individuals,15,1,N.5,1,3,69,1,1
+570,(Global)  (NUT/C-CA4/N.6)  Number of people benefitting training and/or community awareness sessions on infant and young child feeding in emergencies,1,1,1,1,Individuals,Individuals,15,1,N.6,1,3,66,0,1
+571,(Global)  (NUT/C-CA5/N.a)  Number of households with malnourished children received cash and voucher assistance,1,1,1,1,Individuals,Individuals,15,0,N.a,1,3,67,1,1
+572,"(Global)  (PRO/C-CA8/PG.1)  Number of human rights and/or protection monitoring missions, analyses and/or reports that inform the humanitarian response",0,0,0,0,Missions,Missions,16,1,PG.1,1,3,80,0,1
+573,(Global)  (PRO/C-CA32/PM.2)  Number of areas/items cleared of explosive hazards,0,0,0,0,Areas/Items,Areas/Items,21,1,PM.2,1,3,109,0,1
+574,"(Global)  (PRO/C-CA33/PM.3)  Number of explosive ordnance survivors receng legal, health, rehabilitation and psychosocial care, and/or economic support",1,1,1,1,Individuals,Individuals,21,1,PM.3,1,3,110,1,1
+575,(Global)  (PRO/C-CA34/PM.4)  Number of people receiving training to deliver explosive ordnance risk education,1,1,1,1,Individuals,Individuals,21,1,PM.4,1,3,111,0,1
+576,(Global)  (PRO/C-CA13/PP.1a)  Number of protection referral mechanisms and/or pathways established,0,0,0,0,Mechanisms,Mechanisms,16,1,PP.1a,1,3,74,0,1
+577,(Global)  (PRO/C-CA13/PP.1b)  Number of people accessing protection referral mechanisms and/or pathways,1,1,1,1,Individuals,Individuals,16,1,PP.1b,1,3,74,0,1
+578,"(Global)  (PRO/C-CA12/PP.a)  Number of individuals whose protection risks were reduced through targeted risk-mitigation interventions (e.g., safety messages, movement guidance, hotlines).",1,1,1,1,Individuals,Individuals,16,1,PP.a,1,3,73,0,1
+579,"(Global)  (PRO/C-CA14/PP.b)  Number of individuals receiving legal assistance, legal advice, or paralegal support.",1,1,1,1,Individuals,Individuals,16,1,PP.b,1,3,75,1,1
+580,(Global)  (PRO/C-CA15/PP.c)  Number of individuals whose protection concerns were identified through human rights or protection monitoring.,1,1,1,1,Individuals,Individuals,16,1,PP.c,1,3,76,0,1
+581,(Global)  (PRO/C-CA17/PP.d)  Number of prevention of violence against women and girls personnel deployed,1,1,1,1,Individuals,Individuals,18,1,PP.d,1,3,94,0,1
+582,(Global)  (PRO/C-CA11/PS.1a)  Number of people accessing women- and girl-friendly safe spaces and/or centres,1,1,1,1,Individuals,Individuals,16,1,PS.1a,1,3,72,1,1
+583,(Global)  (PRO/C-CA18/PS.1a)  Number of people accessing women- and girl-friendly safe spaces and/or centres,1,1,1,1,Individuals,Individuals,18,1,PS.1a,1,3,95,1,1
+584,"(Global)  (PRO/C-CA11/PS.1b)  Number of women- and girl-friendly safe spaces and/or centres constructed, rehabilitated and/or supported",0,1,0,1,Woman/Girl friendly space,Woman/Girl friendly space,16,1,PS.1b,1,3,72,0,1
+585,(Global)  (PRO/C-CA18/PS.2)  Number of people receiving violence psycho-social support and/or violence case management,1,1,1,1,Individuals,Individuals,18,1,PS.2,1,3,95,1,1
+586,"(Global)  (PRO/C-CA11/PS.2)  Number of people receiving violence psycho-social support and/or violence case management (for medical support, use SP.5)",1,1,1,1,Individuals,Individuals,16,1,PS.2,1,3,72,1,1
+587,(Global)  (PRO/C-CA19/PS.a)  Number of individuals who received life-saving protection support through newly established or strengthened violence prevention and risk-mitigation mechanisms.,1,1,1,1,Individuals,Individuals,18,1,PS.a,1,3,96,0,1
+588,(Global)  (PRO/C-CA20/PS.b)  Number of individuals who accessed Violence risk-mitigation services supported through inter-cluster and community-based systems.,1,1,1,1,Individuals,Individuals,18,1,PS.b,1,3,98,0,1
+589,"(Global)  (PRO/C-CA22/PS.c)  Number of violence survivors supported to access safe, confidential and appropriate services.",1,1,1,1,Individuals,Individuals,18,1,PS.c,1,3,100,1,1
+590,(Global)  (HEA/C-CA10/RH.1)  Number of births attended by skilled health personnel,0,0,0,0,Births,Births,11,1,RH.1,1,3,43,1,1
+591,(Global)  (SHL/C-CA1/SN.1a)  Number of people receiving in-kind shelter assistance,1,1,1,1,Individuals,Individuals,22,1,SN.1a,1,3,112,1,1
+592,(Global)  (SHL/C-CA3/SN.2a)  Number of people receiving in-kind NFI assistance,1,1,1,1,Individuals,Individuals,22,1,SN.2a,1,3,117,1,1
+593,(Global)  (SHL/C-CA2/SN.3)  Number of shelters and common shelter structures constructed or rehabilitated,0,0,0,0,Shelter structure,Shelter structure,22,1,SN.3,1,3,114,0,1
+594,(Global)  (SHL/C-CA4/SN.6)  Number of people accessing shelter services,1,1,1,1,Individuals,Individuals,22,1,SN.6,1,3,118,1,1
+595,(Global)  (SHL/C-CA1/SN.a)  Number of people receiving Shelter CVA,1,1,1,1,Individuals,Individuals,22,0,SN.a,1,3,112,1,1
+596,(Global)  (SHL/C-CA3/SN.b)  Number of people receiving NFI CVA,1,1,1,1,Individuals,Individuals,22,0,SN.b,1,3,117,1,1
+597,"(Global)  (HEA/C-CA11/SP.5)  Number of violence survivors receiving medical assistance, including clinical management of rape",1,1,1,1,Individuals,Individuals,11,1,SP.5,1,3,44,1,1
+598,(Global)  (WSH/C-CA7/WS.13 )  Number of communal sanitation facilities (e.g. latrines) and/or communal bathing facilities constructed or rehabilitated,0,0,0,0,Facilities,Facilities,23,1,WS.13,1,3,127,0,1
+599,(Global)  (WSH/C-CA7/WS.14)  Number of household sanitation facilities (e.g. latrines) and/or household bathing facilities constructed or rehabilitated,0,0,0,0,Facilities,Facilities,23,1,WS.14,1,3,127,0,1
+600,(Global)  (WSH/C-CA7/WS.16b)  Number of WASH/hygiene kits distributed,0,0,0,0,Kits,Kits,23,1,WS.16b,1,3,126,0,1
+601,(Global)  (WSH/C-CA8/WS.17)  Number of people receiving WASH/hygiene messaging,1,1,1,1,Individuals,Individuals,23,1,WS.17,1,3,128,0,1
+602,"(Global)  (WSH/C-CA6/WS.6)  Number of people accessing sufficient and safe water for drinking, cooking and/or personal hygiene use as per agreed sector standard",1,1,1,1,Individuals,Individuals,23,1,WS.6,1,3,125,1,1
+603,(Global)  (WSH/C-CA6/WS.a)  Number of households receiving water and/or hygiene support through CVAs,0,0,0,0,Households,Households,23,0,WS.a,1,3,125,1,1
+604,(Global)  (WSH/C-CA7/WS.b)  Number of individuals reached with hygiene promotion sessions on a regular basis,1,1,1,1,Individuals,Individuals,23,0,WS.b,1,3,126,0,1
+605,(Global)  (WSH/C-CA7/WS.c)  Number of households receiving hygiene kits (incl. menstrual hygiene items),0,0,0,0,Households,Households,23,0,WS.c,1,3,126,0,1
+606,(Global) (FSA/C-CA1/AS.1) Number of individuals who received life-saving assistance through the distribution of items from emergency stockpiles.,1,1,1,1,Individuals,Individuals,9,1,AS.1,1,3,19,1,1
+607,(Global) (FSA/C-CA10/Ed.a) Number of children benefitting from school feeding programme (if not already taken into account by other Food Security indicators),1,1,1,1,Individuals,Individuals,9,1,Ed.a,1,3,20,0,1
+608,(Global) (FSA/C-CA2/AS.2) Number of implementing partner staff receiving training to support programme implementation,1,1,1,1,Individuals,Individuals,9,1,AS.2,1,3,21,0,1
+609,(Global) (FSA/C-CA3/AS.3) Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,9,0,AS.3,1,3,22,0,1
+610,(Global) (FSA/C-CA3/AS.4) Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,9,0,AS.4,1,3,22,0,1
+611,(Global) (FSA/C-CA3/AS.5) Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,9,0,AS.5,1,3,22,0,1
+612,"(Global) (FSA/C-CA3/AS.6) Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,9,0,AS.6,1,3,22,0,1
+613,"(Global) (FSA/C-CA3/AS.7) Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,9,0,AS.7,1,3,22,0,1
+614,(Global) (FSA/C-CA3/AS.8) Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,9,1,AS.8,1,3,22,0,1
+615,(Global) (FSA/C-CA3/AS.9) Number of community-based complaints\feedback mechanisms established,0,0,0,0,CFM,CFM,9,1,AS.9,1,3,22,0,1
+616,(Global) (FSA/C-CA3/FN.1a) Number of people receiving in-kind food assistance,1,1,1,1,Individuals,Individuals,9,1,FN.1a,1,3,23,1,1
+617,(Global) (FSA/C-CA3/FN.1b) Quantity of food assistance distributed in MT,0,0,0,0,MT,MT,9,1,FN.1b,1,3,23,0,1
+618,(Global) (FSA/C-CA3/FN.a) Number of people receiving recurrent cash transfers or vouchers,1,1,1,1,Individuals,Individuals,9,0,FN.a,1,3,23,1,2
+619,(Global) (FSA/C-CA4/Ag.1) Number of people receiving agricultural inputs (items/packages/kits),1,1,1,1,Individuals,Individuals,9,1,Ag.1,1,3,24,1,1
+620,(Global) (FSA/C-CA4/Ag.9) Number of people receiving fishing inputs (items/packages/kits),1,1,1,1,Individuals,Individuals,9,1,Ag.9,1,3,24,1,1
+621,"(Global) (FSA/C-CA5/Ag.2) Number of animals vaccinated, dewormed and/or treated",0,0,0,0,Animals,Animals,9,1,Ag.2,1,3,25,0,1
+622,(Global) (FSA/C-CA5/Ag.3) Number of people receiving livestock inputs (animal feed/live animals/kits/packages),1,1,1,1,Individuals,Individuals,9,1,Ag.3,1,3,25,1,1
+623,(Global) (FSA/C-CA5/Ag.4) Number of animals distributed,0,0,0,0,Animals,Animals,9,1,Ag.4,1,3,25,0,1
+624,(Global) (FSA/C-CA5/Ag.5) Quantity of animal feed distributed in MT,0,0,0,0,MT,MT,9,1,Ag.5,1,3,25,0,1
+625,(Global) (FSA/C-CA5/Ag.h) Number of households receiving improved animal feed/fodder support,0,0,0,0,Households,Households,9,0,Ag.h,1,3,25,0,1
+626,(Global) (FSA/C-CA6/Ag.a) Number of individuals supported with emergency micro-gardening or micro-livestock inputs,1,1,1,1,Individuals,Individuals,9,1,Ag.a,1,3,26,0,1
+627,(Global) (FSA/C-CA6/Ag.b) Number of individuals receiving fuel-efficient stoves or SAFE-related energy support.,1,1,1,1,Individuals,Individuals,9,1,Ag.b,1,3,26,0,1
+628,(Global) (FSA/C-CA7/Ag.c) Number of individuals benefiting from emergency plant pest or disease control inputs or services,1,1,1,1,Individuals,Individuals,9,1,Ag.c,1,3,27,0,1
+629,(Global) (FSA/C-CA8/Ag.4) Number of animals distributed,0,0,0,0,Animals,Animals,9,1,Ag.4,1,3,28,0,1
+630,"(Global) (FSA/C-CA8/Ag.d) Number of individuals benefiting from restored or protected productive assets (e.g., irrigation repairs, embankments, drainage)",1,1,1,1,Individuals,Individuals,9,1,Ag.d,1,3,28,0,1
+631,"(Global) (FSA/C-CA9/Ag.g) Number of individuals supported with emergency food storage solutions (hermetic bags, silos, bins)",1,1,1,1,Individuals,Individuals,9,1,Ag.g,1,3,29,0,1
+632,(Global)  (FSC/C-CA8/Ag.4)  Number of animals distributed,0,0,0,0,Animals,Animals,10,1,Ag.4,1,3,39,0,1
+633,(Global)  (HEA/C-CA1/H.2)  Number of people receiving surgical procedures for trauma,1,1,1,1,Individuals,Individuals,11,1,H.2,1,3,41,1,1
+634,(Global)  (HEA/C-CA5/H.X1)  Number of people vaccinated - Measles containing  vaccine,1,1,1,1,Individuals,Individuals,11,1,H.X1,1,3,52,1,1
+635,(Global)  (HEA/C-CA7/H.7)  Number of functional health facilities supported,0,0,0,0,Health Facilities,Health Facilities,11,1,H.7,1,3,54,0,1
+636,(Global)  (HEA/C-CA9/H.g)  Number of people vaccinated - DTP 3 (i.e. third dose only),1,1,1,1,People,People,11,1,H.g,1,3,56,1,1
+637,"(Global)  (PRO/C-CA10/PG.1)  Number of human rights and/or protection monitoring missions, analyses and/or reports that inform the humanitarian response",0,0,0,0,Missions,Missions,16,1,PG.1,1,3,71,0,1
+638,(Global)  (PRO/C-CA16/PP.e)  Number of people affected benefiting from emergency cash assistance or direct service payments,1,1,1,1,Individuals,Individuals,16,0,PP.e,1,3,77,1,1
+639,"(Global)  (PRO/C-CA23/CP.3)  Number of children receiving protection support (e.g. family tracing, reunification, reintegration, case management services, etc)",1,1,1,1,Individuals,Individuals,17,1,CP.3,1,3,84,1,1
+640,"(Global)  (PRO/C-CA24/CP.3)  Number of children receiving protection support (e.g. family tracing, reunification, reintegration, case management services, etc)",1,1,1,1,Individuals,Individuals,17,1,CP.3,1,3,85,1,1
+641,"(Global)  (PRO/C-CA28/CP.3)  Number of children receiving protection support (e.g. family tracing, reunification, reintegration, case management services, etc)",1,1,1,1,Individuals,Individuals,17,1,CP.3,1,3,89,1,1
+642,"(Global)  (PRO/C-CA29/CP.3)  Number of children receiving protection support (e.g. family tracing, reunification, reintegration, case management services, etc)",1,1,1,1,Individuals,Individuals,17,1,CP.3,1,3,90,1,1
+643,"(Global)  (PRO/C-CA30/CP.3)  Number of children receiving protection support (e.g. family tracing, reunification, reintegration, case management services, etc)",1,1,1,1,Individuals,Individuals,17,1,CP.3,1,3,92,1,1
+644,(Global)  (SHL/C-CA5/SN.3)  Number of shelters and common shelter structures constructed or rehabilitated,0,0,0,0,Shelter structure,Shelter structure,22,1,SN.3,1,3,119,0,1
+645,(Global)  (CCM/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,1,1,AS.10,1,3,130,0,2
+646,(Global)  (LSV/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,4,1,AS.10,1,3,131,0,2
+647,(Global)  (LSV/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,6,1,AS.10,1,3,132,0,2
+648,(Global)  (FSC/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,10,1,AS.10,1,3,133,0,2
+649,(Global)  (HEA/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,11,1,AS.10,1,3,134,0,2
+650,(Global)  (MPC/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,13,1,AS.10,1,3,135,0,2
+651,(Global)  (NUT/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,15,1,AS.10,1,3,136,0,2
+652,(Global)  (PRO/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,16,1,AS.10,1,3,137,0,2
+653,(Global)  (PRO/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,17,1,AS.10,1,3,138,0,2
+654,(Global)  (PRO/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,18,1,AS.10,1,3,139,0,2
+655,(Global)  (PRO/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,19,1,AS.10,1,3,140,0,2
+656,(Global)  (PRO/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,21,1,AS.10,1,3,141,0,2
+657,(Global)  (SHL/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,22,1,AS.10,1,3,142,0,2
+658,(Global)  (WSH/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,23,1,AS.10,1,3,143,0,2
+659,(Global)  (FSA/C-CA5/AS.10)  Number of people receiving recurrent services,1,1,1,1,Individuals,Individuals,9,1,AS.10,1,3,144,0,2
+660,(Global)  (CCM/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,1,1,AS.11,1,3,145,0,2
+661,(Global)  (LSV/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,4,1,AS.11,1,3,146,0,2
+662,(Global)  (LSV/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,6,1,AS.11,1,3,147,0,2
+663,(Global)  (FSC/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,10,1,AS.11,1,3,148,0,2
+664,(Global)  (HEA/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,11,1,AS.11,1,3,149,0,2
+665,(Global)  (MPC/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,13,1,AS.11,1,3,150,0,2
+666,(Global)  (NUT/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,15,1,AS.11,1,3,151,0,2
+667,(Global)  (PRO/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,16,1,AS.11,1,3,152,0,2
+668,(Global)  (PRO/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,17,1,AS.11,1,3,153,0,2
+669,(Global)  (PRO/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,18,1,AS.11,1,3,154,0,2
+670,(Global)  (PRO/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,19,1,AS.11,1,3,155,0,2
+671,(Global)  (PRO/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,21,1,AS.11,1,3,156,0,2
+672,(Global)  (SHL/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,22,1,AS.11,1,3,157,0,2
+673,(Global)  (WSH/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,23,1,AS.11,1,3,158,0,2
+674,(Global)  (FSA/C-CA6/AS.11)  Number of people receiving recurrent in-kind assistance,1,1,1,1,Individuals,Individuals,9,1,AS.11,1,3,159,0,2
+675,"(Global)  (WSH/C-CA7/WS.16a)  Number of people receiving critical WASH supplies (e.g., WASH/hygiene kits, including menstrual hygiene items)",1,1,1,1,Individuals,Individuals,23,1,WS.16a,1,3,126,1,1
+676,(Global)  (CCM/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,1,1,AP.1b,2,3,,0,
+677,(Global)  (CCM/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,1,1,AP.2b,2,3,,0,
+678,(Global)  (CCM/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,1,1,AP.3b,2,3,,0,
+679,"(Global)  (CCM/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,1,1,AP.4b,2,3,,0,
+680,"(Global)  (CCM/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,1,1,AP.5b,2,3,,0,
+681,(Global)  (CCM/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,1,1,AP.6b,2,3,,0,
+682,(Global)  (CCM/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,1,1,Cash.6,2,3,,0,
+683,(Global)  (CCM/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,1,1,Cash.7,2,3,,0,
+684,(Global)  (FSA/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,9,1,AP.1b,2,3,,0,
+685,(Global)  (FSA/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,9,1,AP.2b,2,3,,0,
+686,(Global)  (FSA/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,9,1,AP.3b,2,3,,0,
+687,"(Global)  (FSA/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,9,1,AP.4b,2,3,,0,
+688,"(Global)  (FSA/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,9,1,AP.5b,2,3,,0,
+689,(Global)  (FSA/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,9,1,AP.6b,2,3,,0,
+690,(Global)  (FSA/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,9,1,Cash.6,2,3,,0,
+691,(Global)  (FSA/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,9,1,Cash.7,2,3,,0,
+692,(Global)  (FSC/Ag.7)  Percentage change in crop yields,0,0,0,0,Percentage,%,10,1,Ag.7,2,3,,0,
+693,(Global)  (FSC/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,10,1,AP.1b,2,3,,0,
+694,(Global)  (FSC/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,10,1,AP.2b,2,3,,0,
+695,(Global)  (FSC/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,10,1,AP.3b,2,3,,0,
+696,"(Global)  (FSC/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,10,1,AP.4b,2,3,,0,
+697,"(Global)  (FSC/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,10,1,AP.5b,2,3,,0,
+698,(Global)  (FSC/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,10,1,AP.6b,2,3,,0,
+699,(Global)  (FSC/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,10,1,Cash.6,2,3,,0,
+700,(Global)  (FSC/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,10,1,Cash.7,2,3,,0,
+701,(Global)  (FSC/FS.3)  Average reduced Coping Strategies Index (rCSI),0,0,0,0,Decimal,Decimal,10,1,FS.3,2,3,,0,
+702,(Global)  (FSC/FS.5a)  Percentage of households with an acceptable food consumption score,0,0,0,0,Percentage,%,10,1,FS.5a,2,3,,0,
+703,(Global)  (FSC/FS.5b)  Percentage of households with a borderline food consumption score,0,0,0,0,Percentage,%,10,1,FS.5b,2,3,,0,
+704,(Global)  (FSC/FS.5c)  Percentage of households with a poor food consumption score,0,0,0,0,Percentage,%,10,1,FS.5c,2,3,,0,
+705,(Global)  (HEA/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,11,1,AP.1b,2,3,,0,
+706,(Global)  (HEA/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,11,1,AP.2b,2,3,,0,
+707,(Global)  (HEA/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,11,1,AP.3b,2,3,,0,
+708,"(Global)  (HEA/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,11,1,AP.4b,2,3,,0,
+709,"(Global)  (HEA/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,11,1,AP.5b,2,3,,0,
+710,(Global)  (HEA/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,11,1,AP.6b,2,3,,0,
+711,(Global)  (HEA/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,11,1,Cash.6,2,3,,0,
+712,(Global)  (HEA/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,11,1,Cash.7,2,3,,0,
+713,(Global)  (LSV/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,4,1,AP.1b,2,3,,0,
+714,(Global)  (LSV/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,6,1,AP.1b,2,3,,0,
+715,(Global)  (LSV/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,4,1,AP.2b,2,3,,0,
+716,(Global)  (LSV/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,6,1,AP.2b,2,3,,0,
+717,(Global)  (LSV/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,4,1,AP.3b,2,3,,0,
+718,(Global)  (LSV/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,6,1,AP.3b,2,3,,0,
+719,"(Global)  (LSV/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,4,1,AP.4b,2,3,,0,
+720,"(Global)  (LSV/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,6,1,AP.4b,2,3,,0,
+721,"(Global)  (LSV/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,4,1,AP.5b,2,3,,0,
+722,"(Global)  (LSV/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,6,1,AP.5b,2,3,,0,
+723,(Global)  (LSV/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,4,1,AP.6b,2,3,,0,
+724,(Global)  (LSV/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,6,1,AP.6b,2,3,,0,
+725,(Global)  (LSV/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,4,1,Cash.6,2,3,,0,
+726,(Global)  (LSV/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,6,1,Cash.6,2,3,,0,
+727,(Global)  (LSV/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,4,1,Cash.7,2,3,,0,
+728,(Global)  (LSV/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,6,1,Cash.7,2,3,,0,
+729,(Global)  (LSV/CS.5)  Percentage of users reported satisfied with services provided,0,0,0,0,Percentage,%,4,1,CS.5,2,3,,0,
+730,(Global)  (LSV/CS.5)  Percentage of users reported satisfied with services provided,0,0,0,0,Percentage,%,6,1,CS.5,2,3,,0,
+731,(Global)  (LSV/CS.9)  Percentage of service requests that have been completed,0,0,0,0,Percentage,%,4,1,CS.9,2,3,,0,
+732,(Global)  (LSV/CS.9)  Percentage of service requests that have been completed,0,0,0,0,Percentage,%,6,1,CS.9,2,3,,0,
+733,(Global)  (MPC/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,13,1,AP.1b,2,3,,0,
+734,(Global)  (MPC/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,13,1,AP.2b,2,3,,0,
+735,(Global)  (MPC/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,13,1,AP.3b,2,3,,0,
+736,"(Global)  (MPC/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,13,1,AP.4b,2,3,,0,
+737,"(Global)  (MPC/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,13,1,AP.5b,2,3,,0,
+738,(Global)  (MPC/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,13,1,AP.6b,2,3,,0,
+739,(Global)  (MPC/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,13,1,Cash.6,2,3,,0,
+740,(Global)  (MPC/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,13,1,Cash.7,2,3,,0,
+741,(Global)  (NUT/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,15,1,AP.1b,2,3,,0,
+742,(Global)  (NUT/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,15,1,AP.2b,2,3,,0,
+743,(Global)  (NUT/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,15,1,AP.3b,2,3,,0,
+744,"(Global)  (NUT/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,15,1,AP.4b,2,3,,0,
+745,"(Global)  (NUT/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,15,1,AP.5b,2,3,,0,
+746,(Global)  (NUT/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,15,1,AP.6b,2,3,,0,
+747,(Global)  (NUT/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,15,1,Cash.6,2,3,,0,
+748,(Global)  (NUT/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,15,1,Cash.7,2,3,,0,
+749,(Global)  (NUT/N.2b)  Percentage of people who were admitted for MAM treatment who recovered (MAM recovery rate),0,0,0,0,Percentage,%,15,1,N.2b,2,3,,0,
+750,(Global)  (NUT/N.3b)  Percentage of people who were admitted for SAM treatment who recovered (SAM recovery rate),0,0,0,0,Percentage,%,15,1,N.3b,2,3,,0,
+751,(Global)  (PRO/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,16,1,AP.1b,2,3,,0,
+752,(Global)  (PRO/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,17,1,AP.1b,2,3,,0,
+753,(Global)  (PRO/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,18,1,AP.1b,2,3,,0,
+754,(Global)  (PRO/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,19,1,AP.1b,2,3,,0,
+755,(Global)  (PRO/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,21,1,AP.1b,2,3,,0,
+756,(Global)  (PRO/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,16,1,AP.2b,2,3,,0,
+757,(Global)  (PRO/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,17,1,AP.2b,2,3,,0,
+758,(Global)  (PRO/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,18,1,AP.2b,2,3,,0,
+759,(Global)  (PRO/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,19,1,AP.2b,2,3,,0,
+760,(Global)  (PRO/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,21,1,AP.2b,2,3,,0,
+761,(Global)  (PRO/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,16,1,AP.3b,2,3,,0,
+762,(Global)  (PRO/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,17,1,AP.3b,2,3,,0,
+763,(Global)  (PRO/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,18,1,AP.3b,2,3,,0,
+764,(Global)  (PRO/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,19,1,AP.3b,2,3,,0,
+765,(Global)  (PRO/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,21,1,AP.3b,2,3,,0,
+766,"(Global)  (PRO/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,16,1,AP.4b,2,3,,0,
+767,"(Global)  (PRO/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,17,1,AP.4b,2,3,,0,
+768,"(Global)  (PRO/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,18,1,AP.4b,2,3,,0,
+769,"(Global)  (PRO/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,19,1,AP.4b,2,3,,0,
+770,"(Global)  (PRO/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,21,1,AP.4b,2,3,,0,
+771,"(Global)  (PRO/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,16,1,AP.5b,2,3,,0,
+772,"(Global)  (PRO/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,17,1,AP.5b,2,3,,0,
+773,"(Global)  (PRO/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,18,1,AP.5b,2,3,,0,
+774,"(Global)  (PRO/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,19,1,AP.5b,2,3,,0,
+775,"(Global)  (PRO/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,21,1,AP.5b,2,3,,0,
+776,(Global)  (PRO/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,16,1,AP.6b,2,3,,0,
+777,(Global)  (PRO/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,17,1,AP.6b,2,3,,0,
+778,(Global)  (PRO/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,18,1,AP.6b,2,3,,0,
+779,(Global)  (PRO/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,19,1,AP.6b,2,3,,0,
+780,(Global)  (PRO/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,21,1,AP.6b,2,3,,0,
+781,(Global)  (PRO/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,16,1,Cash.6,2,3,,0,
+782,(Global)  (PRO/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,17,1,Cash.6,2,3,,0,
+783,(Global)  (PRO/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,18,1,Cash.6,2,3,,0,
+784,(Global)  (PRO/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,19,1,Cash.6,2,3,,0,
+785,(Global)  (PRO/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,21,1,Cash.6,2,3,,0,
+786,(Global)  (PRO/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,16,1,Cash.7,2,3,,0,
+787,(Global)  (PRO/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,17,1,Cash.7,2,3,,0,
+788,(Global)  (PRO/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,18,1,Cash.7,2,3,,0,
+789,(Global)  (PRO/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,19,1,Cash.7,2,3,,0,
+790,(Global)  (PRO/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,21,1,Cash.7,2,3,,0,
+791,(Global)  (SHL/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,22,1,AP.1b,2,3,,0,
+792,(Global)  (SHL/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,22,1,AP.2b,2,3,,0,
+793,(Global)  (SHL/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,22,1,AP.3b,2,3,,0,
+794,"(Global)  (SHL/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,22,1,AP.4b,2,3,,0,
+795,"(Global)  (SHL/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,22,1,AP.5b,2,3,,0,
+796,(Global)  (SHL/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,22,1,AP.6b,2,3,,0,
+797,(Global)  (SHL/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,22,1,Cash.6,2,3,,0,
+798,(Global)  (SHL/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,22,1,Cash.7,2,3,,0,
+799,(Global)  (SHL/SN.7)  Percentage of households reporting adequate access to household non-food items,0,0,0,0,Percentage,%,22,1,SN.7,2,3,,0,
+800,(Global)  (SHL/SN.8)  Percentage of households whose shelter solutions meet agreed technical and performance standards,0,0,0,0,Percentage,%,22,1,SN.8,2,3,,0,
+801,(Global)  (WSH/AP.1b)  Percentage of affected people who state that they are aware of their rights and entitlements,0,0,0,0,Percentage,%,23,1,AP.1b,2,3,,0,
+802,(Global)  (WSH/AP.2b)  Percentage of affected people who state that they are aware of feedback and complaints mechanisms established for their use,0,0,0,0,Percentage,%,23,1,AP.2b,2,3,,0,
+803,(Global)  (WSH/AP.3b)  Percentage of affected people who state that they were consulted on the humanitarian response,0,0,0,0,Percentage,%,23,1,AP.3b,2,3,,0,
+804,"(Global)  (WSH/AP.4b)  Percentage of affected people who state that the assistance, services and/or protection provided correspond with their needs",0,0,0,0,Percentage,%,23,1,AP.4b,2,3,,0,
+805,"(Global)  (WSH/AP.5b)  Percentage of affected people who state that they were able to access humanitarian assistance and services in a safe, accessible, accountable and participatory manner",0,0,0,0,Percentage,%,23,1,AP.5b,2,3,,0,
+806,(Global)  (WSH/AP.6b)  Percentage of issues identified in feedback processes for which solutions are in process or closed,0,0,0,0,Percentage,%,23,1,AP.6b,2,3,,0,
+807,(Global)  (WSH/Cash.6)  Percentage of women reporting shared decision making on cash transfer use,0,0,0,0,Percentage,%,23,1,Cash.6,2,3,,0,
+808,(Global)  (WSH/Cash.7)  Percentage of people (e.g. agro-dealers/retailers/suppliers/traders) who report an increase in goods sales compared to before the cash intervention,0,0,0,0,Percentage,%,23,1,Cash.7,2,3,,0,
+809,"(Global)  (WSH/WS.12)  Percentage of people who are using facilities and services to support environmental health as part of WASH programming (e.g. solid waste management and disposal, drainage, vector control activities. etc.)",0,0,0,0,Percentage,%,23,1,WS.12,2,3,,0,
+810,(Global)  (WSH/WS.19)  Percentage of households that can demonstrate effective treatment of their water to meet the recognized standards for water quality,0,0,0,0,Percentage,%,23,1,WS.19,2,3,,0,
+811,(Global)  (WSH/WS.20)  Percentage of people with improved knowledge that demonstrate safe hygiene practices that have received hygiene promotion and/or distribution of hygiene items/materials.,0,0,0,0,Percentage,%,23,1,WS.20,2,3,,0,
+812,(Global)  (WSH/WS.21)  Percentage of people who report to feel safe and secure accessing WASH services,0,0,0,0,Percentage,%,23,1,WS.21,2,3,,0,
+813,(Global)  (WSH/WS.9a)  Percentage of people who report using a safe and dignified sanitation facility with handwashing facility (with soap),0,0,0,0,Percentage,%,23,1,WS.9a,2,3,,0,
+814,(Global)  (CCS/C-CA1/CS.6)  Number of Security Risk Assessments conducted,0,0,0,0,Assessments,Assessments,2,1,CS.6,1,3,174,0,
+815,"(Global)  (CCS/C-CA1/CS.7)  Number of security updates and/or reports shared with HCT, ICCG and/or relevant sub-national humanitarian coordination structures",0,0,0,0,Reports,Reports,2,1,CS.7,1,3,174,0,
+816,(Global)  (CCS/C-CA1/CS.b)  Number of organizations supported with common safety and security services,0,0,0,0,Organizations,Organizations,2,1,CS.b,1,3,174,0,
+817,(Global)  (CCS/C-CA2/CS.c)  Number of humanitarian hubs supported,0,0,0,0,Hubs,Hubs,2,1,CS.c,1,3,175,0,
+818,"(Global)  (CCS/C-CA3/CS.d)  Number of assessments following shocks (rapid needs assessments, etc.)",0,0,0,0,Assessments,Assessments,2,1,CS.d,1,3,176,0,
+819,"(Global)  (CCS/C-CA3/CS.e)  Number of assessments to inform area-level planning (area-based assessments, etc. area-level community consultations, site/infrastructure mapping etc.)",0,0,0,0,Assessments,Assessments,2,1,CS.e,1,3,176,0,
+820,(Global)  (CCS/C-CA4/CS.f)  Percentage of target population reached with PSEA messaging,0,0,0,0,Percentage,%,2,1,CS.f,1,3,177,0,
+821,(Global)  (CCS/C-CA5/CS.g)  Number of children and adults who have access to a safe and accessible channel to report sexual exploitation and abuse by personnel who provide assistance to affected populations.,1,1,1,1,Individuals,Individuals,2,1,CS.g,1,3,178,0,
+822,(Global)  (CCS/C-CA6/CS.h)  Percentage of survivors satisfied with the support received,0,0,0,0,Percentage,%,2,1,CS.h,1,3,179,0,

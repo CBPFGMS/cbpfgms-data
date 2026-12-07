@@ -17,7 +17,7 @@ const DIRECTORY_PATH = path.resolve(__dirname, "..", "data");
 
 const errorArray: ErrorResponse[] = [];
 
-const startYear = 2026,
+const startYear = 2023,
 	lastYear = new Date().getFullYear(),
 	yearsRange = `${startYear}_${lastYear}`;
 

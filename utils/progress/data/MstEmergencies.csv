@@ -1,0 +1,30 @@
+EmergencyTypeId,EmergencyTypeName,EmergencyCategoryId,EmergencyCategoryName,EmergencyGroupId,EmergencyGroupName
+27,Climate / natural disaster - Drought,5,Drought,4,Climate / natural disaster
+1,Climate / natural disaster - Earthquake,6,Earthquake,4,Climate / natural disaster
+33,Climate / natural disaster - Fire/Explosion,23,Fire/Explosion,4,Climate / natural disaster
+5,Climate / natural disaster - Flood,9,Flood,4,Climate / natural disaster
+6,Climate / natural disaster - Heat/cold wave,10,Heat/cold wave ,4,Climate / natural disaster
+8,Climate / natural disaster - Insect infestation,12,Insect infestation,4,Climate / natural disaster
+4,Climate / natural disaster - Storm,17,Storm,4,Climate / natural disaster
+3,Climate / natural disaster - Tsunami,18,Tsunami,4,Climate / natural disaster
+2,Climate / natural disaster - Volcano,22,Volcano,4,Climate / natural disaster
+16,Conflict - Displacement,4,Displacement,1,Conflict
+18,Conflict - Post-conflict needs,15,Post-conflict Needs,1,Conflict
+15,Conflict - Refugees,16,Refugees situation,1,Conflict
+17,Conflict - Violence/clashes,21,Violence/Clashes,1,Conflict
+13,Disease Outbreak - Animal Disease,1,Animal Disease,2,Disease outbreak
+9,Disease Outbreak - Cholera,2,Cholera,2,Disease outbreak
+12,Disease Outbreak - Covid-19,3,Covid-19,2,Disease outbreak
+11,Disease Outbreak - Ebola,7,Ebola,2,Disease outbreak
+10,Disease Outbreak - Measles,13,Measles,2,Disease outbreak
+30,Disease Outbreak - Other disease outbreak,24,Other disease outbreak,2,Disease outbreak
+14,Disease Outbreak - Unspecified Health Emergency,20,Unspecified Health Emergency,2,Disease outbreak
+21,Multiple Emergencies,14,Multiple Emergencies,3,Multiple Emergencies
+7,Natural Disaster - Drought,5,Drought,4,Climate / natural disaster
+29,Other - Fire/Explosion,23,Fire/Explosion,6,Other
+28,Other - Human Rights / Protection,11,Human Rights / Protection,6,Other
+31,Other - socio-economic disruption,25,Socio-economic Disruption ,6,Other
+32,Other - Volcano,22,Volcano,6,Other
+20,Unspecified Emergency,19,Unspecified Emergency,5,Unspecified Emergency
+24,Unspecified Emergency - Economic Disruption,8,Economic Disruption ,5,Unspecified Emergency
+26,Unspecified Emergency - Human Rights,11,Human Rights / Protection,5,Unspecified Emergency
