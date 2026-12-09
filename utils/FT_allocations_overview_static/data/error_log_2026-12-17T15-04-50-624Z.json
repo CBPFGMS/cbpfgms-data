@@ -1,0 +1,47 @@
+[
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo2/odata/ProjectSummaryV2?AllocationYear=2026&$format=csv",
+    "date": "2026-12-17T15:04:44.929Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=CBPF_Global_PROJ_SUMMARY_Agg_V3&PoolfundCodeAbbrv=&ShowAllPooledFunds=&AdminLocationLevel=&AllocationYear=2026&$format=csv",
+    "date": "2026-12-17T15:04:45.659Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=LOCATION_ACTIVITIES_OneGMS_SUMMARY&PoolfundCodeAbbrv=&FundTypeId=1&AllocationYear=2026&$format=csv",
+    "date": "2026-12-17T15:04:46.254Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo2/odata/MstPooledFund?$format=csv",
+    "date": "2026-12-17T15:04:47.017Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo2/odata/MstClusters?$format=csv",
+    "date": "2026-12-17T15:04:47.579Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo2/odata/MstOrgType?$format=csv",
+    "date": "2026-12-17T15:04:48.071Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo2/odata/MstAllocationSource?$format=csv",
+    "date": "2026-12-17T15:04:48.866Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo2/odata/AllocationTypes?PoolfundCodeAbbrv=&$format=csv",
+    "date": "2026-12-17T15:04:49.917Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=GLB_ACTIVITY_MST&PoolfundCodeAbbrv=&$format=csv",
+    "date": "2026-12-17T15:04:50.624Z"
+  }
+]
