@@ -1,0 +1,130 @@
+{
+  "errorCount": 25,
+  "errors": [
+    {
+      "apiName": "launchedAllocationsData",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:07:41.019Z"
+    },
+    {
+      "apiName": "allocationFlowData",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:07:41.309Z"
+    },
+    {
+      "apiName": "masterPooledFunds",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:07:41.478Z"
+    },
+    {
+      "apiName": "masterPartners",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:07:41.647Z"
+    },
+    {
+      "apiName": "masterSubPartners",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:07:41.816Z"
+    },
+    {
+      "apiName": "allocationsData",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:07:41.985Z"
+    },
+    {
+      "apiName": "contributionsTotalData",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:07:42.153Z"
+    },
+    {
+      "apiName": "targetedPersonsData",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:07:42.321Z"
+    },
+    {
+      "apiName": "targetedPersonsDetailsData",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:07:42.489Z"
+    },
+    {
+      "apiName": "dataGam",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:07:42.657Z"
+    },
+    {
+      "apiName": "masterGam",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:07:42.826Z"
+    },
+    {
+      "apiName": "allocationsDataResults",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:07:43.187Z"
+    },
+    {
+      "apiName": "projectSummaryProgress",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:08:00.028Z"
+    },
+    {
+      "apiName": "sectorsData",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:08:00.196Z"
+    },
+    {
+      "apiName": "globalIndicators",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:08:00.363Z"
+    },
+    {
+      "apiName": "masterOrganizationsProgress",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:08:00.530Z"
+    },
+    {
+      "apiName": "projectStatusMaster",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:08:00.697Z"
+    },
+    {
+      "apiName": "masterAllocationSource",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:08:24.626Z"
+    },
+    {
+      "apiName": "masterSectorsVo2",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:08:40.139Z"
+    },
+    {
+      "apiName": "masterGlobalIndicators",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:08:55.653Z"
+    },
+    {
+      "apiName": "masterEmergencies",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:08:55.821Z"
+    },
+    {
+      "apiName": "projectSummary",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:09:19.963Z"
+    },
+    {
+      "apiName": "projectSummaryAggregate",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:09:35.493Z"
+    },
+    {
+      "apiName": "HRPSummary",
+      "error": "Request failed with status 500",
+      "date": "2026-12-11T17:09:35.666Z"
+    },
+    {
+      "apiName": "emergencySummary",
+      "error": "The operation was aborted.",
+      "date": "2026-12-11T17:10:05.691Z"
+    }
+  ]
+}

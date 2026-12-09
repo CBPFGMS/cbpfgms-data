@@ -1,5 +1,4 @@
 DonorName,CountryName,DonorID,DonorMapID,DonorNativeCurrency,DonorNativeCurrencyAbbrv,GNP,GDP,Population,FootNote,FootNote_Date,Longitude,Latitude,CountryISO2,CountryISO3
-Private Contributions,,163,1030,,,0,0,0
 Afghanistan,Afghanistan,26,26,,,0,0,18879000,,,,,AF,AFG
 African Union,African Union,1,25,,,0,0,0,,,,,A,A
 Algeria,Algeria,27,27,,,46115,0,27325000,,,,,DZ,DZA
@@ -116,6 +115,7 @@ Private Contributions,private donations through UNF,163,131,,,0,0,0,,,,,UNF,A
 UN Foundation,private donations through UNF,132,999,,,0,0,0,,,,,UNF,A
 Public,private donations through UNF,132,1005,,,0,0,0,,,,,UNF,A
 Private Contributions,private donations through UNF,163,1011,,,0,0,0,,,,,UNF,A
+Private Contributions,private donations through UNF,163,1030,,,0,0,0,,,,,UNF,A
 Qatar,Qatar,87,87,,,7810,0,537000,,,,,QA,QAT
 Qatar,Qatar,87,130,,,7810,0,537000,,,,,QA,QAT
 Qatar Charity,Qatar,198,1029,,,7810,0,537000,,,,,QA,QAT
