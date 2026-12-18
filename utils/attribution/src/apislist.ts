@@ -43,6 +43,12 @@ export const apiFiles: ApiFile[] = [
 		extension: "csv",
 	},
 	{
+		url: "https://cbpfgms.github.io/pfbi-data/mst/MstRhpf.json",
+		name: "MstRhpf",
+		type: "complete",
+		extension: "json",
+	},
+	{
 		url: "https://pfbi-eastus2-api-site.azurewebsites.net/bdt2/api/public/v1/beneficiary/?isByLocation=false&process_status=all&$format=csv",
 		name: "TotalBeneficiaries",
 		type: "complete",
