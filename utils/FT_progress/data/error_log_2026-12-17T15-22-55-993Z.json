@@ -1,0 +1,62 @@
+[
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=PF_PROJ_SUMMARY&PoolfundCodeAbbrv=&ShowAllPooledFunds=&FundTypeId=1&AllocationYears=2026_2026&$format=csv",
+    "date": "2026-12-17T15:22:43.274Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=PF_RPT_CLST_BENEF&PoolfundCodeAbbrv=&ShowAllPooledFunds=&FundTypeId=1&AllocationYears=2026_2026&$format=csv",
+    "date": "2026-12-17T15:22:43.851Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapi.unocha.org/vo2/odata/AllocationTypes?PoolfundCodeAbbrv=&AllocationYears=2026_2026&$format=csv",
+    "date": "2026-12-17T15:22:44.847Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapi.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=BENEF_TYPE_MST",
+    "date": "2026-12-17T15:22:45.237Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapi.unocha.org/vo2/odata/MstPooledFund?$format=csv",
+    "date": "2026-12-17T15:22:45.607Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapi.unocha.org/vo2/odata/MstAllocationSource?$format=csv",
+    "date": "2026-12-17T15:22:45.976Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapi.unocha.org/vo2/odata/MstOrgType?$format=csv",
+    "date": "2026-12-17T15:22:46.582Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapi.unocha.org/vo2/odata/MstClusters?$format=csv",
+    "date": "2026-12-17T15:22:46.997Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=MstCVAType",
+    "date": "2026-12-17T15:22:47.714Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=GLB_INDIC_MST&GlobalIndicatorType=&$format=csv",
+    "date": "2026-12-17T15:22:48.109Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=PF_ORG_SUMMARY&PoolfundCodeAbbrv=&FundTypeId=1&$format=csv",
+    "date": "2026-12-17T15:22:55.247Z"
+  },
+  {
+    "errorMessage": "fetch failed",
+    "url": "https://cbpfapib.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=APIDAT_CVA&PoolfundCodeAbbrv=&AllocationYear=&FundTypeId=1&$format=csv",
+    "date": "2026-12-17T15:22:55.993Z"
+  }
+]

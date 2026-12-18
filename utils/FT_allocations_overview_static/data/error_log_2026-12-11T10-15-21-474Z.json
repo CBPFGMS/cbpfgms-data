@@ -1,0 +1,47 @@
+[
+  {
+    "errorMessage": "HTTP error! status: 500",
+    "url": "https://cbpfapib.unocha.org/vo2/odata/ProjectSummaryV2?AllocationYear=2026&$format=csv",
+    "date": "2026-12-11T10:14:46.749Z"
+  },
+  {
+    "errorMessage": "HTTP error! status: 500",
+    "url": "https://cbpfapib.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=CBPF_Global_PROJ_SUMMARY_Agg_V3&PoolfundCodeAbbrv=&ShowAllPooledFunds=&AdminLocationLevel=&AllocationYear=2026&$format=csv",
+    "date": "2026-12-11T10:14:57.730Z"
+  },
+  {
+    "errorMessage": "HTTP error! status: 500",
+    "url": "https://cbpfapib.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=LOCATION_ACTIVITIES_OneGMS_SUMMARY&PoolfundCodeAbbrv=&FundTypeId=1&AllocationYear=2026&$format=csv",
+    "date": "2026-12-11T10:15:08.306Z"
+  },
+  {
+    "errorMessage": "HTTP error! status: 500",
+    "url": "https://cbpfapib.unocha.org/vo2/odata/MstPooledFund?$format=csv",
+    "date": "2026-12-11T10:15:19.303Z"
+  },
+  {
+    "errorMessage": "HTTP error! status: 404",
+    "url": "https://cbpfapib.unocha.org/vo2/odata/MstClusters?$format=csv",
+    "date": "2026-12-11T10:15:19.982Z"
+  },
+  {
+    "errorMessage": "HTTP error! status: 500",
+    "url": "https://cbpfapib.unocha.org/vo2/odata/MstOrgType?$format=csv",
+    "date": "2026-12-11T10:15:20.092Z"
+  },
+  {
+    "errorMessage": "HTTP error! status: 404",
+    "url": "https://cbpfapib.unocha.org/vo2/odata/MstAllocationSource?$format=csv",
+    "date": "2026-12-11T10:15:20.737Z"
+  },
+  {
+    "errorMessage": "HTTP error! status: 500",
+    "url": "https://cbpfapib.unocha.org/vo2/odata/AllocationTypes?PoolfundCodeAbbrv=&$format=csv",
+    "date": "2026-12-11T10:15:20.847Z"
+  },
+  {
+    "errorMessage": "HTTP error! status: 404",
+    "url": "https://cbpfapib.unocha.org/vo3/odata/GlobalGenericDataExtract?SPCode=GLB_ACTIVITY_MST&PoolfundCodeAbbrv=&$format=csv",
+    "date": "2026-12-11T10:15:21.474Z"
+  }
+]
