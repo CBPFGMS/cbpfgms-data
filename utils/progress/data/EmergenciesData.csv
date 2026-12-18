@@ -144,8 +144,8 @@ PooledFundId,PooledFundName,CHFId,CHFProjectCode,OrganizationName,OrganizationAc
 23,Afghanistan,34387,CBPF-AFG-24-R-INGO-34387,Aga Khan Foundation- Afghanistan ,AKF - A,International NGO,2024 2nd Reserve Allocation,2024,Under Audit,982681.85,18,Conflict - Post-conflict needs,100.00
 23,Afghanistan,34394,CBPF-AFG-24-R-INGO-34394,Catholic Relief Services,CRS,International NGO,2024 2nd Reserve Allocation,2024,Under Audit,237000.00,6,Climate / natural disaster - Heat/cold wave,100.00
 23,Afghanistan,34395,CBPF-AFG-24-R-INGO-34395,JOHANNITER,JUH,International NGO,2024 2nd Reserve Allocation,2024,Under Final Reporting,627630.33,6,Climate / natural disaster - Heat/cold wave,100.00
-23,Afghanistan,34403,CBPF-AFG-24-R-INGO-34403,FUTURE GENERATIONS AFGHANISTAN,FGA,International NGO,2024 2nd Reserve Allocation,2024,Under Audit,390815.47,5,Climate / natural disaster - Flood,50.00
 23,Afghanistan,34403,CBPF-AFG-24-R-INGO-34403,FUTURE GENERATIONS AFGHANISTAN,FGA,International NGO,2024 2nd Reserve Allocation,2024,Under Audit,390815.47,27,Climate / natural disaster - Drought,50.00
+23,Afghanistan,34403,CBPF-AFG-24-R-INGO-34403,FUTURE GENERATIONS AFGHANISTAN,FGA,International NGO,2024 2nd Reserve Allocation,2024,Under Audit,390815.47,5,Climate / natural disaster - Flood,50.00
 23,Afghanistan,34415,CBPF-AFG-24-R-INGO-34415,Norwegian Afghanistan Committee,NAC,International NGO,2024 2nd Reserve Allocation,2024,Under Audit,709715.30,6,Climate / natural disaster - Heat/cold wave,100.00
 23,Afghanistan,34416,CBPF-AFG-24-R-INGO-34416,Agency for Technical Cooperation and Development,ACTED,International NGO,2024 2nd Reserve Allocation,2024,Under Audit,696959.63,18,Conflict - Post-conflict needs,100.00
 23,Afghanistan,34417,CBPF-AFG-24-R-INGO-34417,CORDAID,Cordaid,International NGO,2024 2nd Reserve Allocation,2024,Under Audit,437682.48,6,Climate / natural disaster - Heat/cold wave,100.00
@@ -223,8 +223,8 @@ PooledFundId,PooledFundName,CHFId,CHFProjectCode,OrganizationName,OrganizationAc
 23,Afghanistan,35079,CBPF-AFG-25-R-INGO-35079,Danish Assistance to Afghan Rehabilitation and Technical Training,DAARTT,International NGO,2025 1st Reserve Allocation,2025,Under Audit,660158.05,5,Climate / natural disaster - Flood,100.00
 23,Afghanistan,35080,CBPF-AFG-25-R-INGO-35080,Relief International,RI,International NGO,2025 1st Reserve Allocation,2025,Under Final Reporting,300000.02,18,Conflict - Post-conflict needs,100.00
 23,Afghanistan,35082,CBPF-AFG-25-R-INGO-35082,Mission East,ME,International NGO,2025 1st Reserve Allocation,2025,Under Audit,686734.25,18,Conflict - Post-conflict needs,100.00
-23,Afghanistan,35086,CBPF-AFG-25-R-INGO-35086,Danish Refugee Council,DRC,International NGO,2025 1st Reserve Allocation,2025,Under Audit,600000.00,5,Climate / natural disaster - Flood,20.00
 23,Afghanistan,35086,CBPF-AFG-25-R-INGO-35086,Danish Refugee Council,DRC,International NGO,2025 1st Reserve Allocation,2025,Under Audit,600000.00,27,Climate / natural disaster - Drought,80.00
+23,Afghanistan,35086,CBPF-AFG-25-R-INGO-35086,Danish Refugee Council,DRC,International NGO,2025 1st Reserve Allocation,2025,Under Audit,600000.00,5,Climate / natural disaster - Flood,20.00
 23,Afghanistan,35089,CBPF-AFG-25-R-INGO-35089,Danish Refugee Council,DRC,International NGO,2025 1st Reserve Allocation,2025,Under Audit,700000.00,27,Climate / natural disaster - Drought,30.00
 23,Afghanistan,35089,CBPF-AFG-25-R-INGO-35089,Danish Refugee Council,DRC,International NGO,2025 1st Reserve Allocation,2025,Under Audit,700000.00,5,Climate / natural disaster - Flood,50.00
 23,Afghanistan,35089,CBPF-AFG-25-R-INGO-35089,Danish Refugee Council,DRC,International NGO,2025 1st Reserve Allocation,2025,Under Audit,700000.00,18,Conflict - Post-conflict needs,20.00
@@ -334,9 +334,9 @@ PooledFundId,PooledFundName,CHFId,CHFProjectCode,OrganizationName,OrganizationAc
 23,Afghanistan,35088,CBPF-AFG-25-R-UN-35088,International Organization for Migration,IOM,UN Agency,2025 1st Reserve Allocation,2025,Under Final Reporting,1721023.46,5,Climate / natural disaster - Flood,50.00
 23,Afghanistan,35122,CBPF-AFG-25-R-UN-35122,United Nations High Commissioner for Refugees,UNHCR,UN Agency,2025 1st Reserve Allocation,2025,Under Final Reporting,1158711.71,18,Conflict - Post-conflict needs,42.00
 23,Afghanistan,35122,CBPF-AFG-25-R-UN-35122,United Nations High Commissioner for Refugees,UNHCR,UN Agency,2025 1st Reserve Allocation,2025,Under Final Reporting,1158711.71,5,Climate / natural disaster - Flood,58.00
-23,Afghanistan,35143,CBPF-AFG-25-R-UN-35143,United Nations Children's Fund,UNICEF,UN Agency,2025 1st Reserve Allocation,2025,Under Final Reporting,694046.36,27,Climate / natural disaster - Drought,30.00
 23,Afghanistan,35143,CBPF-AFG-25-R-UN-35143,United Nations Children's Fund,UNICEF,UN Agency,2025 1st Reserve Allocation,2025,Under Final Reporting,694046.36,5,Climate / natural disaster - Flood,15.00
 23,Afghanistan,35143,CBPF-AFG-25-R-UN-35143,United Nations Children's Fund,UNICEF,UN Agency,2025 1st Reserve Allocation,2025,Under Final Reporting,694046.36,18,Conflict - Post-conflict needs,55.00
+23,Afghanistan,35143,CBPF-AFG-25-R-UN-35143,United Nations Children's Fund,UNICEF,UN Agency,2025 1st Reserve Allocation,2025,Under Final Reporting,694046.36,27,Climate / natural disaster - Drought,30.00
 23,Afghanistan,35220,CBPF-AFG-25-R-UN-35220,United Nations Human Settlements Programme (UN-HABITAT),UN-HABITAT,UN Agency,2025 1st Reserve Allocation,2025,Under Final Reporting,297331.47,18,Conflict - Post-conflict needs,100.00
 23,Afghanistan,35625,CBPF-AFG-25-R-UN-35625,UN Women,UNWOMEN,UN Agency,2025 2nd Reserve Allocation: pilot consortium approach,2025,Under Final Reporting,799807.10,18,Conflict - Post-conflict needs,100.00
 23,Afghanistan,35631,CBPF-AFG-25-R-UN-35631,International Organization for Migration,IOM,UN Agency,2025 4th Reserve Allocation: Border Response,2025,Under Final Reporting,3200000.03,16,Conflict - Displacement,100.00
@@ -724,12 +724,9 @@ PooledFundId,PooledFundName,CHFId,CHFProjectCode,OrganizationName,OrganizationAc
 17,CAR,39590,CBPF-CAR-26-R-NGO-39590,Association des Femmes pour la Promotion de l'Entreprenariat,AFPE,National NGO,2026 First Reserve Allocation,2026,Mise en oeuvre & rapportage,539280.00,18,Conflict - Post-conflict needs,100.00
 17,CAR,39598,CBPF-CAR-26-R-NGO-39598,Forces des Nations pour des Œuvres Humanitaires et Développement Durable,FNOHD,National NGO,2026 First Reserve Allocation,2026,Sous rapportage final,75000.00,18,Conflict - Post-conflict needs,100.00
 17,CAR,39599,CBPF-CAR-26-R-NGO-39599,Organisation pour la Promotion des Initiatives de developpement Durable,OPID,National NGO,2026 First Reserve Allocation,2026,Mise en oeuvre & rapportage,250000.00,18,Conflict - Post-conflict needs,100.00
-<<<<<<< HEAD
-=======
 17,CAR,41379,CBPF-CAR-26-R-NGO-NSFT-41379,African Relief Service,ARS,National NGO,[RA2-2026 US] Réponse humanitaire multisectorielle vitales dans 17 sous-préfectures de République Centrafricaine en sévérité intersectorielle 4,2026,Mise en oeuvre & rapportage,2250000.00,15,Conflict - Refugees,40.00
 17,CAR,41379,CBPF-CAR-26-R-NGO-NSFT-41379,African Relief Service,ARS,National NGO,[RA2-2026 US] Réponse humanitaire multisectorielle vitales dans 17 sous-préfectures de République Centrafricaine en sévérité intersectorielle 4,2026,Mise en oeuvre & rapportage,2250000.00,17,Conflict - Violence/clashes,30.00
 17,CAR,41379,CBPF-CAR-26-R-NGO-NSFT-41379,African Relief Service,ARS,National NGO,[RA2-2026 US] Réponse humanitaire multisectorielle vitales dans 17 sous-préfectures de République Centrafricaine en sévérité intersectorielle 4,2026,Mise en oeuvre & rapportage,2250000.00,16,Conflict - Displacement,30.00
->>>>>>> d08887d5941b05b909405acd7f00cbba5bdd4461
 17,CAR,41407,CBPF-CAR-26-R-NGO-NSFT-41407,Cinéma Numérique Ambulant centrafrique,CNA-C,National NGO,[RA2-2026 US] Réponse humanitaire multisectorielle vitales dans 17 sous-préfectures de République Centrafricaine en sévérité intersectorielle 4,2026,Mise en oeuvre & rapportage,913706.58,17,Conflict - Violence/clashes,25.00
 17,CAR,41407,CBPF-CAR-26-R-NGO-NSFT-41407,Cinéma Numérique Ambulant centrafrique,CNA-C,National NGO,[RA2-2026 US] Réponse humanitaire multisectorielle vitales dans 17 sous-préfectures de République Centrafricaine en sévérité intersectorielle 4,2026,Mise en oeuvre & rapportage,913706.58,15,Conflict - Refugees,25.00
 17,CAR,41407,CBPF-CAR-26-R-NGO-NSFT-41407,Cinéma Numérique Ambulant centrafrique,CNA-C,National NGO,[RA2-2026 US] Réponse humanitaire multisectorielle vitales dans 17 sous-préfectures de République Centrafricaine en sévérité intersectorielle 4,2026,Mise en oeuvre & rapportage,913706.58,16,Conflict - Displacement,50.00
@@ -1245,8 +1242,8 @@ PooledFundId,PooledFundName,CHFId,CHFProjectCode,OrganizationName,OrganizationAc
 53,Ethiopia,33226,CBPF-ETH-24-R-INGO-33226,Imagine 1 Day International Organization,Imagine1day,International NGO,2024 First Reserve Allocation,2024,Under Audit,600000.00,16,Conflict - Displacement,100.00
 53,Ethiopia,33227,CBPF-ETH-24-R-INGO-33227,World Vision International Ethiopia,WVIE,International NGO,2024 First Reserve Allocation,2024,Under Audit,600000.00,27,Climate / natural disaster - Drought,100.00
 53,Ethiopia,33249,CBPF-ETH-24-R-INGO-33249,ZOA from Relief to Recovery,ZOA,International NGO,2024 First Reserve Allocation,2024,Under Audit,999999.99,16,Conflict - Displacement,100.00
-53,Ethiopia,33260,CBPF-ETH-24-R-INGO-33260,Action Against Hunger,AAH,International NGO,2024 First Reserve Allocation,2024,Under Audit,600000.00,16,Conflict - Displacement,50.00
 53,Ethiopia,33260,CBPF-ETH-24-R-INGO-33260,Action Against Hunger,AAH,International NGO,2024 First Reserve Allocation,2024,Under Audit,600000.00,27,Climate / natural disaster - Drought,50.00
+53,Ethiopia,33260,CBPF-ETH-24-R-INGO-33260,Action Against Hunger,AAH,International NGO,2024 First Reserve Allocation,2024,Under Audit,600000.00,16,Conflict - Displacement,50.00
 53,Ethiopia,33265,CBPF-ETH-24-R-INGO-33265,GOAL,GOAL,International NGO,2024 First Reserve Allocation,2024,Under Audit,600000.00,27,Climate / natural disaster - Drought,100.00
 53,Ethiopia,33266,CBPF-ETH-24-R-INGO-33266,Care Ethiopia,CARE,International NGO,2024 First Reserve Allocation,2024,Under Audit,600000.00,27,Climate / natural disaster - Drought,100.00
 53,Ethiopia,33304,CBPF-ETH-24-R-INGO-33304,International Medical Corps,IMC,International NGO,2024 First Reserve Allocation,2024,Under Audit,800000.00,16,Conflict - Displacement,100.00
